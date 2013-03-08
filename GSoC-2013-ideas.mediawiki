@@ -17,7 +17,7 @@ Exposure to Object Oriented programming in general will also be gained.
 
 == Ideas ==
 
-=== Idea 1: New C++ standard (C++11) support ===
+=== New C++ standard (C++11) support ===
 
 SWIG can parse and support most of standard C++ (1998, minor updates in
 2003). However, there are numerous changes in the new C++ standard, known as C++11
@@ -46,13 +46,17 @@ Background reading:
 * [http://www.open-std.org/JTC1/SC22/WG21/] - The C++ standards committee.
 * [http://htmlpreview.github.com/?https://github.com/swig/swig/blob/gsoc2009-matevz/Doc/Manual/Cpp0x.html] - C++0x work completed in 2009.
 
-=== Idea 1a: Support for C11 ===
+Difficulty: medium-hard
+
+=== Support for C11 ===
 The C11 standard was published and we don't know how well SWIG will support it. The interested student would need to be familiar with C and get to know the additions to the C standard. Any missing functionality would need to be added to SWIG and documented along with examples.
+
+Difficulty: easy-medium
 
 Background reading:
 * [http://en.wikipedia.org/wiki/C11_(C_standard_revision)] High level overview of C11 containing links to information
 
-=== Idea 2: Support for C as target language ===
+=== Support for C as target language ===
 The goal of this project would be to finish the work started on "gsoc2008-maciekd" and developed further on the "gsoc2012-c" branch and ensure that it's in a state good enough to be merged into SWIG master. Analysing which test cases fail would be the first step and then coming up with proposals to fix would then be needed.
 
 Difficulty: easy-medium
@@ -61,7 +65,7 @@ Background reading:
 * Code development branch https://github.com/swig/swig/tree/gsoc2012-c
 * Some preliminary documentation http://htmlpreview.github.com/?https://github.com/swig/swig/blob/gsoc2012-c/Doc/Manual/C.html
 
-=== Idea 3: Using source code documentation comments ===
+=== Using source code documentation comments ===
 C/C++ code is often documented using plain C/C++ comments within the code,
 or nowadays, Doxygen is pretty much the de-facto tool for documenting C++
 code. Many of the target languages also have their standard way of generating
@@ -88,7 +92,7 @@ Background reading:
 *  [https://github.com/swig/swig/tree/gsoc2012-doxygen Github branch]
 
 
-=== Idea 4: Enhance Objective C support ===
+=== Enhance Objective C support ===
 SWIG contains experimental support for generating Objective C wrappers (added as part of GSoC 2009), which can be used to make C/C++ objects available to MacOS X applications (and iPhone,iPad) . The Objective C module is mostly functional, but has some rough edges and unimplemented features. The goal of this project is to finish the work done on the gsoc2009-ashishs99 branch and to bring the Objective C module to a state where it can be merged into SWIG trunk. 
 
 Some of the areas, where the branch needs improvement is (in no particular order): 
@@ -113,7 +117,7 @@ Background reading:
 
 Potential Mentor: Ashish Sharma
 
-=== Idea 5: New module for Javascript===
+=== New module for Javascript===
 This idea stems from the discussion on the swig developers list for Javascript bindings with SWIG. The scope of the project is not limited to a particular JS Engine. However, student is free to pick up the JS engine of choice. Please see the links for more details:
 
 Why embed Javascript?
@@ -130,12 +134,14 @@ Background reading:
 
 Potential Mentor: Ashish Sharma
 
-=== Idea 6: Java annotations support ===
+=== Java annotations support ===
 JDK 1.5 introduced annotations which is a syntax for adding meta data to Java elements such as methods, classes, parameters etc. SWIG needs a way for a user to add annotations to the SWIG generated proxy code. The implementation would be very similar to the C# attributes support currently in the C# module.
 
 The interested student should have some knowledge of C, C++ and Java as well as a desire to learn more about these languages. This project is rated easy, and is probably too small by itself to make a suitable GSoC project, so you should either look to expand upon it, or combine it with another idea (for example, idea 7 below).
 
-=== Idea 7: Better Multiple Inheritance Support ===
+Difficulty: easy-medium
+
+=== Better Multiple Inheritance Support ===
 The requirement is to improve SWIG in the area of multiple inheritance
 support. For target languages, such as Python, which support multiple
 inheritance, there is a natural mapping between C++ and Python in this
@@ -166,7 +172,7 @@ Background reading:
 
 *  [http://thread.gmane.org/gmane.comp.programming.swig.devel/18403]
 
-=== Idea 8: Add support for Scilab 6 ===
+=== Add support for Scilab 6 ===
 
 Scilab is a numerical computing high level language. It is pretty similar to Octave/Matlab in its syntax.
 In a previous GSoC, a Scilab binding has been developed. While it is almost completed, it is still in a dedicated branch.
@@ -192,7 +198,7 @@ Background reading:
 
 Mentor: Sylvestre Ledru - sylvestre.ledru@scilab-enterprises.com
 
-=== Idea 9: Rework PHP backend to create objects using the Zend API ===
+=== Rework PHP backend to create objects using the Zend API ===
 
 Currently SWIG's PHP backend generates a PHP module which wraps a C++ API as a set of flat functions,
 and also generates a .php file containing classes with methods which call these flat functions.
@@ -208,7 +214,7 @@ Background reading:
 * [http://devzone.zend.com/1435/wrapping-c-classes-in-a-php-extension/]
 * [http://swig.org/Doc2.0/Php.html]
 
-=== Idea 10: Extend namespace support to more languages ===
+=== Extend namespace support to more languages ===
 SWIG now supports mapping C++ namespaces into namespaces or equivalent
 concepts in the target languages using the %nspace directive, but currently this is only implemented for C# and Java.
 
@@ -217,15 +223,23 @@ This project would be to expand this to support as many target languages as poss
 Background reading:
 * [http://www.swig.org/Doc2.0/SWIGPlus.html#SWIGPlus_nspace]
 
-=== Idea 11: Improve expression parsing ===
+Difficulty: medium
+
+=== Improve expression parsing ===
 SWIG needs to be able to parse C/C++ expressions for constants, default parameter values, and template parameters.  Currently there are some limitations to what is supported.
 
-This project would be to eliminate these limitations.
+This goal of this project would be to eliminate these limitations.
 
-=== Idea 12: Template template support ===
+Difficulty: medium
+
+=== Template template support ===
 "Template template parameter support is flaky and could be sorted out."
 
-=== Idea 13: Windows Phone WinRT support ===
+A chance to get involved in some advanced C++ features.
+
+Difficulty: difficult
+
+=== Windows Phone WinRT support ===
 The goal is to provide native C/C++ access for Windows Phone/WinRT either via PInvoke by enhancing the C# target language or by picking completing the COM wrappers.
 
 Background reading:
@@ -233,18 +247,24 @@ Background reading:
 * [https://github.com/swig/swig/tree/gsoc2008-jezabek] Initial COM work done in GSoC 2008.
 * [http://htmlpreview.github.com/?https://github.com/swig/swig/blob/gsoc2008-jezabek/Doc/Manual/COM.html] - Documentation on the COM work.
 
-=== Idea 14: Nested classes ===
-Supporting nested C structs and nested C++ classes has been done in the C++ parser. Initial support has been put in place for C# and Java is underway. Other target languages need this support added in.
+Difficulty: medium-hard
 
-=== Idea 15: Output Cython code for Python ===
-Add Cython support, that is, output Cython code instead of C/C++ and Python when wrapping C/C++ libraries. Either a new module would be needed or the Python module adapted to for Cython.
+=== Nested classes ===
+Supporting nested C structs and nested C++ classes has been done in the C++ parser. Initial support has been put in place for C# and Java is underway. Other target languages need this support added in.
 
 Background reading:
 * [https://github.com/wkalinin/swig] Development branch for nested classes in Github.
 
+Difficulty: medium-hard
+
+=== Output Cython code for Python ===
+Add Cython support, that is, output Cython code instead of C/C++ and Python when wrapping C/C++ libraries. Either a new module would be needed or the Python module adapted to for Cython.
+
 Background reading:
 * [http://thread.gmane.org/gmane.comp.programming.swig.devel/22334] - Idea suggestion on the swig-devel mailing list.
 * [http://www.cython.org/] - Information on Cython
+
+Difficulty: medium
 
 === Further Ideas ===
 We encourage students to suggest their own ideas. The flexibility and power of SWIG is immense as it will parse C/C++ and has the machinery to easily generate any code. Additionally, there are a number of [http://sourceforge.net/tracker/?atid=351645&group_id=1645&func=browse feature requests] which could be implemented. Interested students should email the community on the [http://www.swig.org/mail.html swig-user mailing list] where we can give more information.
