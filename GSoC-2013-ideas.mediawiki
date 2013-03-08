@@ -204,9 +204,12 @@ Background reading:
 
 === Idea 10: Extend namespace support to more languages ===
 SWIG now supports mapping C++ namespaces into namespaces or equivalent
-concepts in the target languages, but currently this is only implemented for C# and Java.
+concepts in the target languages using the %nspace directive, but currently this is only implemented for C# and Java.
 
 This project would be to expand this to support as many target languages as possible.
+
+Background reading:
+* [http://www.swig.org/Doc2.0/SWIGPlus.html#SWIGPlus_nspace]
 
 === Idea 11: Improve expression parsing ===
 SWIG needs to be able to parse C/C++ expressions for constants, default parameter values, and template parameters.  Currently there are some limitations to what is supported.
