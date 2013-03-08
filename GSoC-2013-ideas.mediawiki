@@ -41,21 +41,19 @@ varied so the tasks can be broken into sub-projects.
 
 Background reading:
 
-* http://en.wikipedia.org/wiki/C%2B%2B11 - excellent summary of the new standard and is a good source for ideas to work on.
-* http://gcc.gnu.org/projects/cxx0x.html - the status of C++11 support in GCC is clearly laid out here ... you'll need a working C++ compiler for your chosen new features to verify the implementation.
-* http://www.open-std.org/JTC1/SC22/WG21/ - The C++ standards committee.
-* http://swig.svn.sourceforge.net/viewvc/swig/branches/gsoc2009-matevz/Doc/Manual/Cpp0x.html - C++0x work completed in 2009.
+* [http://en.wikipedia.org/wiki/C%2B%2B11] - excellent summary of the new standard and is a good source for ideas to work on.
+* [http://gcc.gnu.org/projects/cxx0x.html] - the status of C++11 support in GCC is clearly laid out here ... you'll need a working C++ compiler for your chosen new features to verify the implementation.
+* [http://www.open-std.org/JTC1/SC22/WG21/] - The C++ standards committee.
+* [http://htmlpreview.github.com/?https://github.com/swig/swig/blob/gsoc2009-matevz/Doc/Manual/Cpp0x.html] - C++0x work completed in 2009.
 
 === Idea 2: Support for C as target language ===
-The goal of this project would be to finish the work done on "gsoc2008-maciekd" branch and ensure that it's in a state good enough to be merged into SWIG trunk. Analysing which test cases fail would be the first step and then coming up with proposals to fix would then be needed.
+The goal of this project would be to finish the work started on "gsoc2008-maciekd" and developed further on the "gsoc2012-c" branch and ensure that it's in a state good enough to be merged into SWIG master. Analysing which test cases fail would be the first step and then coming up with proposals to fix would then be needed.
 
 Difficulty: easy-medium
 
 Background reading:
-* SVN branch http://swig.svn.sourceforge.net/svnroot/swig/branches/gsoc2008-maciekd
-* Some preliminary documentation http://swig.svn.sourceforge.net/viewvc/swig/branches/gsoc2008-maciekd/Doc/Manual/C.html
-
-Potential Mentor: Vadim Zeitlin
+* Code development branch https://github.com/swig/swig/tree/gsoc2012-c
+* Some preliminary documentation http://htmlpreview.github.com/?https://github.com/swig/swig/blob/gsoc2012-c/Doc/Manual/C.html
 
 === Idea 3: Using source code documentation comments ===
 C/C++ code is often documented using plain C/C++ comments within the code,
@@ -79,9 +77,9 @@ Difficulty: medium
 
 Background reading:
 
-*  http://www.doxygen.org/ 
-*  http://www.dabeaz.com/cgi-bin/wiki.pl?DeveloperInfo/GSoCComments 
-*  [https://swig.svn.sourceforge.net/svnroot/swig/branches/gsoc2008-cherylfoil/ SVN branch]
+*  [http://www.doxygen.org/]
+*  [http://www.dabeaz.com/cgi-bin/wiki.pl?DeveloperInfo/GSoCComments]
+*  [https://github.com/swig/swig/tree/gsoc2012-doxygen Github branch]
 
 
 === Idea 4: Enhance Objective C support ===
@@ -103,9 +101,9 @@ Difficulty: medium
 
 Background reading:
 
-*  http://developer.apple.com/documentation/Cocoa/Conceptual/ObjectiveC/ObjC.pdf
-*  http://www.dabeaz.com/cgi-bin/wiki.pl?ObjectiveCSupport - The original proposal
-*  [https://swig.svn.sourceforge.net/svnroot/swig/branches/gsoc2009-ashishs99 SVN branch from GSoC 2009]
+*  [http://developer.apple.com/documentation/Cocoa/Conceptual/ObjectiveC/ObjC.pdf]
+*  [http://www.dabeaz.com/cgi-bin/wiki.pl?ObjectiveCSupport] - The original proposal
+*  [https://github.com/swig/swig/tree/gsoc2012-objc] Github branch from GSoC 2012
 
 Potential Mentor: Ashish Sharma
 
@@ -120,9 +118,9 @@ Difficulty: medium-difficult
 
 Background reading:
 
-*  http://trac.webkit.org/wiki/JavaScriptCore
-*  https://developers.google.com/v8/
-*  http://article.gmane.org/gmane.comp.programming.swig.devel/20604
+*  [http://trac.webkit.org/wiki/JavaScriptCore]
+*  [https://developers.google.com/v8/]
+*  [http://article.gmane.org/gmane.comp.programming.swig.devel/20604]
 
 Potential Mentor: Ashish Sharma
 
@@ -160,7 +158,7 @@ Difficulty: medium-difficult
 
 Background reading:
 
-*  http://thread.gmane.org/gmane.comp.programming.swig.devel/18403
+*  [http://thread.gmane.org/gmane.comp.programming.swig.devel/18403]
 
 === Idea 8: Add support for Scilab 6 ===
 
@@ -181,8 +179,8 @@ Difficulty: medium
 
 Background reading:
 
-*  http://www.scilab.org/ - The Scilab website
-*  http://wiki.scilab.org/ - The Scilab wiki
+*  [http://www.scilab.org/] - The Scilab website
+*  [http://wiki.scilab.org/] - The Scilab wiki
 *  [http://help.scilab.org/api_scilab api_Scilab]
 *  [http://cgit.scilab.org/scilab/tree/scilab/modules/types/includes?h=YaSp C++ Headers defining access to data]
 
@@ -201,8 +199,8 @@ its PHP backend is a bonus.
 Difficulty: medium
 
 Background reading:
-* http://devzone.zend.com/1435/wrapping-c-classes-in-a-php-extension/
-* http://swig.org/Doc2.0/Php.html
+* [http://devzone.zend.com/1435/wrapping-c-classes-in-a-php-extension/]
+* [http://swig.org/Doc2.0/Php.html]
 
 === Idea 10: Extend namespace support to more languages ===
 SWIG now supports mapping C++ namespaces into namespaces or equivalent
