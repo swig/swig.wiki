@@ -46,6 +46,12 @@ Background reading:
 * [http://www.open-std.org/JTC1/SC22/WG21/] - The C++ standards committee.
 * [http://htmlpreview.github.com/?https://github.com/swig/swig/blob/gsoc2009-matevz/Doc/Manual/Cpp0x.html] - C++0x work completed in 2009.
 
+=== Idea 1a: Support for C11 ===
+The C11 standard was published and we don't know how well SWIG will support it. The interested student would need to be familiar with C and get to know the additions to the C standard. Any missing functionality would need to be added to SWIG and documented along with examples.
+
+Background reading:
+* [http://en.wikipedia.org/wiki/C11_(C_standard_revision)] High level overview of C11 containing links to information
+
 === Idea 2: Support for C as target language ===
 The goal of this project would be to finish the work started on "gsoc2008-maciekd" and developed further on the "gsoc2012-c" branch and ensure that it's in a state good enough to be merged into SWIG master. Analysing which test cases fail would be the first step and then coming up with proposals to fix would then be needed.
 
@@ -218,6 +224,27 @@ This project would be to eliminate these limitations.
 
 === Idea 12: Template template support ===
 "Template template parameter support is flaky and could be sorted out."
+
+=== Idea 13: Windows Phone WinRT support ===
+The goal is to provide native C/C++ access for Windows Phone/WinRT either via PInvoke by enhancing the C# target language or by picking completing the COM wrappers.
+
+Background reading:
+* [http://thread.gmane.org/gmane.comp.programming.swig.devel/22351/focus=22362]
+* [https://github.com/swig/swig/tree/gsoc2008-jezabek] Initial COM work done in GSoC 2008.
+* [http://htmlpreview.github.com/?https://github.com/swig/swig/blob/gsoc2008-jezabek/Doc/Manual/COM.html] - Documentation on the COM work.
+
+=== Idea 14: Nested classes ===
+Supporting nested C structs and nested C++ classes has been done in the C++ parser. Initial support has been put in place for C# and Java is underway. Other target languages need this support added in.
+
+=== Idea 15: Output Cython code for Python ===
+Add Cython support, that is, output Cython code instead of C/C++ and Python when wrapping C/C++ libraries. Either a new module would be needed or the Python module adapted to for Cython.
+
+Background reading:
+* [https://github.com/wkalinin/swig] Development branch for nested classes in Github.
+
+Background reading:
+* [http://thread.gmane.org/gmane.comp.programming.swig.devel/22334] - Idea suggestion on the swig-devel mailing list.
+* [http://www.cython.org/] - Information on Cython
 
 === Further Ideas ===
 We encourage students to suggest their own ideas. The flexibility and power of SWIG is immense as it will parse C/C++ and has the machinery to easily generate any code. Additionally, there are a number of [http://sourceforge.net/tracker/?atid=351645&group_id=1645&func=browse feature requests] which could be implemented. Interested students should email the community on the [http://www.swig.org/mail.html swig-user mailing list] where we can give more information.
