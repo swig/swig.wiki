@@ -155,7 +155,7 @@ The GSoC subject would be:
 
 An average level of C and C++ is required. There is no need to know the internals of Scilab. 
 
-This would be done in collaboration with the Scilab project (also part of the GSOC 2012).
+This would be done in collaboration with the Scilab project (also part of the GSOC 2013).
 
 Difficulty: medium
 
@@ -163,6 +163,7 @@ Background reading:
 
 *  [http://www.scilab.org/] - The Scilab website
 *  [http://wiki.scilab.org/] - The Scilab wiki
+*  [http://wiki.scilab.org/SWIG%20and%20Scilab] - Documentation about Scilab & SWIG
 *  [http://help.scilab.org/api_scilab api_Scilab]
 *  [http://cgit.scilab.org/scilab/tree/scilab/modules/types/includes?h=YaSp C++ Headers defining access to data]
 
