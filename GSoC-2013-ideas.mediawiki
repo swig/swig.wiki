@@ -91,48 +91,18 @@ Background reading:
 *  [http://www.dabeaz.com/cgi-bin/wiki.pl?DeveloperInfo/GSoCComments]
 *  [https://github.com/swig/swig/tree/gsoc2012-doxygen Github branch]
 
-
-=== Enhance Objective C support ===
-SWIG contains experimental support for generating Objective C wrappers (added as part of GSoC 2009), which can be used to make C/C++ objects available to MacOS X applications (and iPhone,iPad) . The Objective C module is mostly functional, but has some rough edges and unimplemented features. The goal of this project is to finish the work done on the gsoc2009-ashishs99 branch and to bring the Objective C module to a state where it can be merged into SWIG trunk. 
-
-Some of the areas, where the branch needs improvement is (in no particular order): 
-
-* Test-suite: As a starting point student have a look at other modules with working test-suite (& examples). This is essentially the much needed improvement.
-
-* Support for Windows and Linux using GNUStep: Note that, Apple' Cocoa is constantly changing, much faster than GNUstep could hope to keep up. So, you would have to make compromises at places. Just make sure all works well with Cocoa and fairly well with GNUstep. Other alternatives should ideally be discussed with the mentor before applying. 
-
-* Director support: This could be taken as a low priority item for now. But ideas to implement it with a justified timeline would definitely be considered.
-
-* Exception handling: An appropriate design (& implementation) for handling exceptions is needed. 
-
-* Misc: There are lots of improvements that can be done to the Obj-C branch. An ideal candidate should have had coded with Obj-C and C++ before. As part of the proposal, student may provide details of an additional feature that he may implement during the GSoC timeline.
-
-Difficulty: medium
-
-Background reading:
-
-*  [http://developer.apple.com/documentation/Cocoa/Conceptual/ObjectiveC/ObjC.pdf]
-*  [http://www.dabeaz.com/cgi-bin/wiki.pl?ObjectiveCSupport] - The original proposal
-*  [https://github.com/swig/swig/tree/gsoc2012-objc] Github branch from GSoC 2012
-
-Potential Mentor: Ashish Sharma
-
-=== New module for Javascript===
-This idea stems from the discussion on the swig developers list for Javascript bindings with SWIG. The scope of the project is not limited to a particular JS Engine. However, student is free to pick up the JS engine of choice. Please see the links for more details:
-
-Why embed Javascript?
-*  It allows us to "bind" (or "attach") native (C/C++) objects to JavaScript objects, such that we can manipulate the native objects from script code. The ubiquitous example of this is the document object available to web browsers.
-*  It allows us to run script code from inside our native application, whether or not we expose this ability to users of our applications. Reasons for doing so might include access to features of the scripting language which the native language does not have or using the scripting engine as a garbage collector.
+=== Enhancing Javascript Module ===
+In GSoC 2012, a new module was introduced for producing Javascript bindings with SWIG. The bindings are generated for both the Google's V8 Engine and Webkit JS Engine. This idea can be worked on this year possibly enhancing the module with new features and/or fixing defects.
 
 Difficulty: medium-difficult
 
 Background reading:
-
 *  [http://trac.webkit.org/wiki/JavaScriptCore]
 *  [https://developers.google.com/v8/]
 *  [http://article.gmane.org/gmane.comp.programming.swig.devel/20604]
+*  [https://github.com/swig/swig/tree/gsoc2012-javascript] Github branch from GSoC 2012
 
-Potential Mentor: Ashish Sharma
+Potential Mentor:
 
 === Java annotations support ===
 JDK 1.5 introduced annotations which is a syntax for adding meta data to Java elements such as methods, classes, parameters etc. SWIG needs a way for a user to add annotations to the SWIG generated proxy code. The implementation would be very similar to the C# attributes support currently in the C# module.
