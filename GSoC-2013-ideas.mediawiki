@@ -76,12 +76,27 @@ the target language wrapper classes/functions in an easy and intuitive way.
 
 In GSoC 2008, this idea was worked on, adding support to SWIG's parser to pick out Doxygen-format
 documentation comments and put them in to the parse tree, and to write out these
-comments in JavaDoc format, translating the more common Doxygen markup.
+comments in Java doc and Python doc format, translating the more
+common Doxygen markup.
 
-It would be cool to build on this by adding more output formats (e.g. PythonDoc, Perl
-POD, etc), and to add support for more Doxygen markup.
+In GSoC 2012 the implementation was improved in both areas - parsing
+and code comment generation. It produces useful output for Java and
+Python.
 
-The interested student must have at least a  basic level of C/C++ and an interest in working with as many of the SWIG target languages as possible (lots of coding experience in these languages isn't required though).  The student will gain an appreciation of compilers/parsers and gain an insight into a wide variety of documentation tools. 
+For GSoC 2013 development could be split to two tasks. The first one
+is replacing current doc parsing in SWIG with Doxygen comment parsing,
+and attaching Doxygen nodes to SWIG nodes. 
+
+The other task includes implementation of translation modules for
+other languages than Java and Pyhon. This task is much simpler, and
+existing code for Java and Python could be used as an example.
+
+The interested student may decide to implement only one of the
+described tasks. At least a basic level of C/C++ is required and
+an interest in working with as many of the SWIG target languages as
+possible (lots of coding experience in these languages isn't required
+though).  The student will gain an appreciation of compilers/parsers
+and gain an insight into a wide variety of documentation tools.
 
 Difficulty: medium
 
