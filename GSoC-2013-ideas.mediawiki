@@ -117,7 +117,7 @@ Background reading:
 *  [http://article.gmane.org/gmane.comp.programming.swig.devel/20604]
 *  [https://github.com/swig/swig/tree/gsoc2012-javascript] Github branch from GSoC 2012
 
-Potential Mentor:
+Potential Mentor: Eric Wing
 
 === Java annotations support ===
 JDK 1.5 introduced annotations which is a syntax for adding meta data to Java elements such as methods, classes, parameters etc. SWIG needs a way for a user to add annotations to the SWIG generated proxy code. The implementation would be very similar to the C# attributes support currently in the C# module.
