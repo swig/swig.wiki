@@ -252,6 +252,18 @@ Background reading:
 
 Difficulty: medium
 
+=== Python common ABI ===
+
+Since Python 3.2, Python has a common ABI (PEP 384). This can be used to 
+create Python binary extensions that can work with all successors of 
+Python 3.2 with no recompilation. The exact same binary extension can be 
+used, which is very interesting for deployment.
+
+The macro Py_LIMITED_API should be defined in order to use the common ABI.
+Adding in this support should probably be done in conjunction with the -builtin and -py3 options.
+
+First suggested on the swig-user mailing list by Didier Trosset on 23 May 2013.
+
 === Further Ideas ===
 We encourage students to suggest their own ideas. The flexibility and power of SWIG is immense as it will parse C/C++ and has the machinery to easily generate any code. Additionally, there are a number of [http://sourceforge.net/tracker/?atid=351645&group_id=1645&func=browse feature requests] which could be implemented. Interested students should email the community on the [http://www.swig.org/mail.html swig-user mailing list] where we can give more information.
 
