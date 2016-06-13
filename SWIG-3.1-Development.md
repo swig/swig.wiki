@@ -7,6 +7,8 @@ The major features for swig-3.1 are covered below.
 ## Doxygen documentation
 C#, Java, Python [#170](https://github.com/swig/swig/pull/170) [gsoc-2012-doxygen](https://github.com/swig/swig/tree/gsoc2012-doxygen). This has currently been reviewed by wsfulton, but could do with tidying up and formatting correctly. Introduces a dependency on the STL.
 
+NB: As of 2016-06-13 @vadz is working on merging [the latest version](https://github.com/vadz/swig/tree/doxygen/) of this branch with the (almost) latest master, please contact or post to the list to avoid work duplication.
+
 ## Minimum Python version support
 The minimum version of Python to be supported will change and is discussed in [#701](https://github.com/swig/swig/issues/701).
 
