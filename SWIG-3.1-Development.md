@@ -15,6 +15,9 @@ The minimum version of Python to be supported will change and is discussed in [#
 ## Simplifying Python options
 There are over 50 command line options for the Python module. The plan is to drastically reduce these. A lot of the reduction will be possible by removing the minimum version of Python supported. The default set of options could be the same as when the optimization flag, ```-O```, is used in swig-3.0.x. The first step towards making this work requires the Python test-suite to support ```-O``` in swig-3.0.x.
 
+This branch: https://github.com/mromberg/swig/tree/optimize
+contains all the pull requests for getting -O to pass all tests.  The individual fixes are done as separate pull requests (which have comments and discussion).
+
 TODO: list all Python options and which ones will be kept.
 
 ## Better standard containers typemaps for Java
