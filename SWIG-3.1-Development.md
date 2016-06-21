@@ -15,8 +15,73 @@ The minimum version of Python to be supported will change and is discussed in [#
 ## Simplifying Python options
 There are over 50 command line options for the Python module. The plan is to drastically reduce these. A lot of the reduction will be possible by removing the minimum version of Python supported. The default set of options could be the same as when the optimization flag, ```-O```, is used in swig-3.0.x. The first step towards making this work requires the Python test-suite to support ```-O``` in swig-3.0.x.
 
+### Support for -O in python test-suite
 This branch: https://github.com/mromberg/swig/tree/optimize
-contains all the pull requests for getting -O to pass all tests.  The individual fixes are done as separate pull requests (which have comments and discussion).  The pull requests are [#724], [#721], [#718] and [#711].
+contains all the pull requests for getting -O to pass all tests.  The individual fixes are done as separate pull requests (which have comments and discussion).  The pull requests are:
+- [#724](https://github.com/swig/swig/pull/724)
+- [#721](https://github.com/swig/swig/pull/721)
+- [#718](https://github.com/swig/swig/pull/718) 
+- [#711](https://github.com/swig/swig/pull/711)
+
+### Python command line options
+| Option  | Description |
+| :-------------- | :------------- |
+| -interface      | Set the lib name to <lib>  |
+| -globals        | Set C global variable name |
+| -shadow         | Enable shadow classing |
+| -proxy          | Same as -shadow |
+| -new_repr       | more verbose __repr__ |
+| -newrepr        | Same as -new_repr |
+| -old_repr       | less verbose __repr__ |
+| -oldrepr        | Same as -old_repr |
+| -classptr       | Generate shadow 'ClassPtr' as in older swig |
+| -noproxy        | Don't generate proxy classes |
+| -noproxyimport  | Don't insert proxy imports derived from %import |
+| -keyword        | Use keyword arguments |
+| -classic        | classic classes only |
+| -cppcast        | C++ casting operators |
+| -nocppcast      | No C++ casting operators |
+| -outputtuple    | PyTuple for output values |
+| -nooutputtuple  | PyList for output values |
+| -nortti         | No C++ rtti |
+| -threads        | Add thread support |
+| -nothreads      | Disable thread support |
+| -safecstrings   | Use safer C string mapping |
+| -nosafecstrings | Use less safe C string mapping |
+| -buildnone      | Py_BuildValue(" ") to obtain Py_None |
+| -nobuildnone    | Py_None is Py_None |
+| -dirvtable      | pseudo virtual table for directors |
+| -nodirvtable    | No pseudo virtual table for directors |
+| -fastunpack     | Fast argument unpacking |
+| -nofastunpack   | traditional UnpackTuple arg unpacking |
+| -fastproxy      | fast proxy for member methods |
+| -nofastproxy    | traditional proxy member methods |
+| -fastquery      | fast query for types |
+| -nofastquery    | traditional query for types |
+| -fastinit       | fast init for classes |
+| -nofastinit     | traditional init for classes |
+| -olddefs        | keep old method definitions |
+| -noolddefs      | no old method definitions |
+| -castmode       | implicit cast between types |
+| -nocastmode     | no implicit casts |
+| -extranative    | extra native wraps for STL containers |
+| -noextranative  | no extra native wraps for STL containers |
+| -modernargs     | "modern" arg packing/unpacking |
+| -nomodernargs   | ParseTuple/CallFunction arg packing |
+| -aliasobj0      | Alias obj0 with -fastunpack |
+| -noaliasobj0    | Don't alias obj0 with -fastunpack |
+| -proxydel       | Generate redundant __del__ |
+| -noproxydel     | No redundant __del__ |
+| -modern         | modern python features only |
+| -nomodern       | compatibility code |
+| -noh            | No output header |
+| -new_vwm        | new value wrapper mode as last resort |
+| -newvwm         | Same as new_vwm |
+| -O              | Enable optimizations |
+| -py3            | Python3 |
+| -builtin        | python built-in types |
+| -relativeimport | Use relative imports |
+
 
 TODO: list all Python options and which ones will be kept.
 
