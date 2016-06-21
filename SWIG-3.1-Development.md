@@ -82,6 +82,13 @@ contains all the pull requests for getting -O to pass all tests.  The individual
 | -builtin        | python built-in types |
 | -relativeimport | Use relative imports |
 
+### Features supported by python.cxx
+This table is incomplete
+
+| Option  | Description |
+| :-------------- | :------------- |
+| nondynamic | |
+
 
 TODO: list all Python options and which ones will be kept.
 
