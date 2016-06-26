@@ -18,10 +18,11 @@ There are over 50 command line options for the Python module. The plan is to dra
 ### Support for -O in python test-suite
 This branch: https://github.com/mromberg/swig/tree/optimize
 contains all the pull requests for getting -O to pass all tests.  The individual fixes are done as separate pull requests (which have comments and discussion).  The pull requests are:
-- [#724](https://github.com/swig/swig/pull/724)
-- [#721](https://github.com/swig/swig/pull/721)
-- [#718](https://github.com/swig/swig/pull/718) 
-- [#711](https://github.com/swig/swig/pull/711)
+- [#724](https://github.com/swig/swig/pull/724) - merged in for swig-3.0.11 release
+- [#721](https://github.com/swig/swig/pull/721) - superceded by [86fd5c](https://github.com/swig/swig/commit/86fd5c98583936c4ea25caf341ec30d2379d05e7) and merged in for swig-3.0.11
+- [#718](https://github.com/swig/swig/pull/718)
+- [#711](https://github.com/swig/swig/pull/711) - superceded by [#730](https://github.com/swig/swig/pull/730) (see below)
+- [#730](https://github.com/swig/swig/pull/730) - merged in for swig-3.0.11 release
 
 ### Python command line options
 | Option  | Description |
