@@ -94,4 +94,7 @@ This table is incomplete
 TODO: list all Python options and which ones will be kept.
 
 ## Better standard containers typemaps for Java
-C++ standard containers don't look neither like C++ nor Java containers in Java wrappers, there are several planned improvements to them, see [this comment](https://github.com/swig/swig/pull/670#issuecomment-219358916)
+
+Make `std::vector<>` conform to standard Java containers interface, notably allowing convenient iteration over it using the for-each loop: done in [this PR](https://github.com/swig/swig/pull/842).
+
+There are several other planned improvements to standard containers, see [this comment](https://github.com/swig/swig/pull/670#issuecomment-219358916)
