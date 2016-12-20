@@ -88,7 +88,7 @@ This table is incomplete
 
 | Option  | Description |
 | :-------------- | :------------- |
-| nondynamic | |
+| nondynamic | #719 proposes removal |
 
 
 TODO: list all Python options and which ones will be kept.
