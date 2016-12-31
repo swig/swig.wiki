@@ -1,0 +1,761 @@
+This page is an inventory of all known SWIG directives with associated documentation status.
+Currently, this is a work in progress. Please add to it if you feel inclined.
+
+-----
+
+'''%aggregate_check'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/Contract.html#Contract_nn4
+
+Defines a function for checking the value of constants within contracts.
+
+-----
+
+'''%allowexception'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/Customization.html#Customization_allowexcept
+
+Turns on exception handling for variables. Sets "allowexcept" feature to "1".
+
+-----
+
+'''%builtinwarn'''
+
+Defined: swigwarnings.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Used to generate warnings messages for conflicts with built-in functions.
+
+-----
+
+'''%callback'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_nn30
+
+Sets the "callback" feature.
+
+-----
+
+'''%catches'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIGPlus.html#SWIGPlus_catches
+
+Attaches exceptions to declarations without any specified. Sets "catches" feature to list of exceptions.
+
+-----
+
+'''%clearallowexception'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "allowexcept" feature.
+
+-----
+
+'''%clearcallback'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "callback" feature.
+
+-----
+
+'''%clearcatches'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "catches" feature.
+
+-----
+
+'''%clearcontract'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "contract" feature.
+
+
+-----
+
+'''%clearcopyctor'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the generation of copy constructors. Clears "copyctor" feature.
+
+-----
+
+'''%cleardelobject'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "del" feature.
+
+-----
+
+'''%cleardirector'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "director" feature.
+
+-----
+
+'''%clearexception'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears any previously defined exception handle. Clears "except" feature.
+
+-----
+
+'''%clearexceptionclass'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears "exceptionclass" feature.
+
+-----
+
+'''%clearexceptionvar'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears "exceptvar" feature.
+
+-----
+
+'''%clearfastdispatch'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears "fastdispatch" feature.
+
+-----
+
+'''%clearimmutable'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears %immutable mode. The same as the %mutable directive.
+
+-----
+
+'''%clearnaturalvar'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears "naturalvar" feature.
+
+-----
+
+'''%clearnewobject'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "new" feature.
+
+-----
+
+'''%clearnodefault'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears %nodefault mode. Deprecated. Clears "nodefault" feature.
+
+-----
+
+'''%clearnodefaultctor'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIGPlus.html#SWIGPlus_nn8
+
+Clears the %nodefaultctor mode globally. Clears "nodefaultctor" feature.
+
+-----
+
+'''%clearnodefaultdtor'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Disables the %nodefaultdtor mode globally. Clears the "nodefaultdtor" feature.
+
+-----
+
+'''%clearnovaluewrapper'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "novaluewrapper" feature.
+
+-----
+
+'''%clearoldnodefault'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "oldnodefault" feature.
+
+-----
+
+'''%clearrefobject'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "ref" feature.
+
+-----
+
+'''%clearunrefobject'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "unref" feature.
+
+-----
+
+'''%clearvaluewrapper'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears the "valuewrapper" feature.
+
+-----
+
+'''%constant'''
+
+Defined: Built-in<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_nn12
+
+Creates a constant.
+
+-----
+
+'''%contract'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/Contract.html#Contract
+
+Creates a contract. Sets the "contract" feature.
+
+-----
+
+'''%copyctor'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIGPlus.html#SWIGPlus_nn10
+
+Enables generation of a copy constructor wrapper. Sets "copyctor" feature to "1".
+
+-----
+
+'''%default'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Clears %nodefault mode. Deprecated. Sets "nodefault" feature to "0".
+
+-----
+
+'''%defaultctor'''
+
+Defined: swig.swg<br />
+Documentation: UNDOCUMENTED
+
+Enables the creation of a default constructor. Sets "nodefaultctor" feature to "0".
+
+-----
+
+'''%defaultdtor'''
+
+Defined: swig.swg<br />
+Documentation: UNDOCUMENTED
+
+Enables the creation of a default destructor. Sets "nodefaultdtor" feature to "0".
+
+-----
+
+'''%define'''
+
+Defined: Built-in. Preprocessor.<br />
+Documentation: http://www.swig.org/Doc3.0/Preprocessor.html#Preprocessor_nn6
+
+Defines a SWIG-specific macro in the preprocessor.
+
+-----
+
+'''%delobject'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/Customization.html#ownership
+
+Specifies that a function is a destructor. Sets "del" feature to "1".
+
+-----
+
+'''%director'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "director" feature to "1".
+
+-----
+
+'''%enddef'''
+
+Defined: Built-in, preprocessor.<br />
+Documentation: http://www.swig.org/Doc3.0/Preprocessor.html#Preprocessor_nn6
+
+End of SWIG macro definition in the preprocessor.
+
+-----
+
+'''%exception'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/Customization.html#exception
+
+Defines an exception handler. Sets the "except" feature.
+
+-----
+
+'''%exceptionclass'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/Ruby.html#Ruby_nn36
+
+Marks a class as being used for an exception. Only documented for Ruby. Sets "exceptionclass" feature to "1".
+
+-----
+
+'''%exceptionvar'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets "exceptvar" feature to "1".
+
+-----
+
+'''%fastdispatch'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "fastdispatch" feature to "1".
+
+
+-----
+
+'''%header'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_nn40
+
+Includes code in the header section of a module. This is user defined code. The bare %{ ... %} declaration inserts code in this section.
+
+-----
+
+'''%ignore'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIGPlus.html#ambiguity_resolution_renaming
+
+Used to ignore specific declarations.
+
+-----
+
+'''%ignoreoperator'''
+
+Defined: swigwarnings.swg<br />
+Documentation: '''UNDOCUMENTED'''.
+
+Ignores operator with special warning message.
+
+-----
+
+'''%ignorewarn'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/Warnings.html#Warnings_nn5
+
+Ignores a declaration, but issues a warning message when doing so.
+
+-----
+
+'''%immutable'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_readonly_variables
+
+Used to specific a read-only variable. Sets "immutable" feature to "1".
+
+-----
+
+'''%init'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_nn40
+
+Includes code in the initialization function of a module.
+
+-----
+
+'''%keywordwarn'''
+
+Defined: swigwarnings.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Issues warning message related to conflicts with keywords.
+
+-----
+
+'''%makedefault'''
+
+Defined: swig.swg<br />
+Documentation: UNDOCUMENTED
+
+The same as %clearnodefault. Deprecated.
+
+-----
+
+'''%mutable'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_readonly_variables
+
+Used to turn off read-only mode. Clears "immutable" feature.
+
+-----
+
+'''%namewarn'''
+
+Defined: Built-in<br />
+Documentation: '''UNDOCUMENTED'''
+
+Issues a warning on a specific declaration name. Similar to %rename.
+
+-----
+
+'''%naturalvar'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIGPlus.html#SWIGPlus_member_data
+
+Declares a member to be a natural variable. Sets "naturalvar" feature to "1".
+
+-----
+
+'''%newobject'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/Customization.html#ownership
+
+Specifies that a function returns newly allocated memory. Sets the "new" feature to "1".
+
+-----
+
+'''%noallowexcept'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/Customization.html#Customization_allowexcept
+
+Turns of exceptions for a variable. Sets "allowexcept" feature to "0".
+
+-----
+
+'''%nocallback'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_nn30
+
+Sets the "callback" feature to "0".
+
+-----
+
+'''%nocontract'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "contract" feature to "0".
+
+-----
+
+'''%nocopyctor'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Disables generation of a copy constructor. Sets "copyctor" feature to "0".
+
+-----
+
+'''%nodefault'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIGPlus.html#SWIGPlus_nn8
+
+Disables default constructor/destructor. Appears to be deprecated. Sets "nodefault" feature to "1".
+
+-----
+
+'''%nodefaultctor'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIGPlus.html#SWIGPlus_nn8
+
+Disables the creation of a default constructor. Sets "nodefaultctor" feature to "1".
+
+-----
+
+'''%nodefaultdtor'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIGPlus.html#SWIGPlus_nn8
+
+Disables the creation of a default destructor. Sets "nodefaultdtor" feature to "1".
+
+-----
+
+'''%nodelobject'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "del" feature to "0".
+
+-----
+
+'''%nodirector'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "director" feature to "0".
+
+-----
+
+'''%noexception'''
+
+Defined: swig.swg<br />
+Documentation: Minimal. http://www.swig.org/Doc3.0/Customization.html#exception
+
+Specifies no exception handler. Sets "except" feature to "0".
+
+-----
+
+'''%noexceptionclass'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets "exceptionclass" feature to 0.
+
+-----
+
+'''%noexceptionvar'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets "exceptvar" feature to "0".
+
+-----
+
+'''%nofastdispatch'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets "fastdispatch" feature to "0".
+
+-----
+
+'''%noimmutable'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Specifies that a variable is read/write. Sets "immutable" feature to "0".
+
+-----
+
+'''%nonaturalvar'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "naturalvar" feature to "0".
+
+-----
+
+'''%nonewobject'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "new" feature to "0".
+
+-----
+
+'''%nooldnodefault'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "oldnodefault" feature to 0.
+
+
+-----
+
+'''%norefobject'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "ref" feature to "0".
+
+-----
+
+'''%nounrefobject'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "unref" feature to "0"
+
+-----
+
+'''%novaluewrapper'''
+
+Defined: swig.swg&lt;/br&gt; Documentation: '''UNDOCUMENTED'''
+
+Sets the "novaluewrapper" feature to "1". Note: Inconsistent with similar directives.
+
+-----
+
+'''%oldnodefault'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "oldnodefault" feature to "1".
+
+-----
+
+'''%readonly'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_readonly_variables
+
+Same as %immutable. Deprecated.
+
+-----
+
+'''%readwrite'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_readonly_variables
+
+Same as %clearimmutable. Deprecated.
+
+-----
+
+'''%refobject'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the the "ref" feature to "1".
+
+-----
+
+'''%rename'''
+
+Defined: Built-in<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_nn28, http://www.swig.org/Doc3.0/SWIGPlus.html#ambiguity_resolution_renaming
+
+Renames a declaration.
+
+-----
+
+'''%runtime'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_nn40
+
+Includes code in the runtime section of a module. The runtime section is the very first part of the wrapper file.
+
+-----
+
+'''%unrefobject'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "unref" feature to "1".
+
+-----
+
+'''%valuewrapper'''
+
+Defined: swig.swg<br />
+Documentation: '''UNDOCUMENTED'''
+
+Sets the "valuewrapper" feature to "1"
+
+
+-----
+'''%warn'''
+
+Defined: Built-in<br />
+Documentation: http://www.swig.org/Doc3.0/Warnings.html#Warnings_nn5
+
+Issues a warning message.
+
+-----
+
+'''%warnfilter'''
+
+Defined: swigwarnings.swg<br />
+Documentation: http://www.swig.org/Doc3.0/Warnings.html#Warnings_suppression
+
+Sets the "warnfilter" feature on a declaration.
+
+-----
+
+'''%wrapper'''
+
+Defined: swig.swg<br />
+Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_nn40
+
+Includes code the wrapper section of a module.
+
