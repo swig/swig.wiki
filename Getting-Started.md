@@ -1,0 +1,163 @@
+Getting Started
+---------------
+
+This page contains advice on what to install in order to get the SWIG examples up and running quickly. It also contains information for building the SWIG executable and distribution tarball and Windows distribution zip file.
+
+Linux - Ubuntu
+--------------
+
+Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander and are also likely to be suitable for Debian.
+Run the following to get the essential tools to build the SWIG executable from the distribution tarball, eg swig-2.0.1.tar.gz:
+
+    sudo apt-get install build-essential libpcre3-dev
+
+If you want to build the SWIG executable from Subversion or Git (ie you are not using the distribution tarball) run the following in addition to the above:
+
+    sudo apt-get install autoconf automake libtool bison subversion git
+
+Run the following which installs the languages that SWIG supports best:
+
+    #Note: Perl is installed by default
+    sudo apt-get install python-dev
+    sudo apt-get install ruby1.8 ruby1.8-dev
+    sudo apt-get install tcl8.5-dev
+    #sudo apt-get install tcl8.4-dev # (Ubuntu 12.04 - Precise Pangolin and earlier)
+    sudo apt-get install mono-devel # For C#
+    sudo apt-get install lua5.1 liblua5.1-0-dev
+    sudo apt-get install octave liboctave-dev
+    #sudo apt-get install octave3.2 octave3.2-headers # (Ubuntu 12.04 - Precise Pangolin and earlier)
+    #sudo apt-get install octave2.9 octave2.9-headers # (Ubuntu 11.04 - Natty Narwhal and earlier)
+    sudo apt-get install php5-cli php5-dev
+    sudo apt-get install openjdk-6-jdk # Open JDK for Java (or see below for Sun JDK)
+    sudo apt-get install guile-1.8-dev
+
+All of the above on Ubuntu Trusty Tahr, use:
+
+    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison git python-dev ruby ruby-dev tcl-dev mono-devel lua5.2 liblua5.2-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev 
+
+All of the above on Ubuntu Raring Ringtail and Saucy Salamander, use:
+
+    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison git python-dev ruby ruby-dev tcl-dev mono-devel lua5.1 liblua5.1-0-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev
+
+All of the above on older versions of Ubuntu:
+
+    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison subversion python-dev ruby ruby1.8-dev tcl8.4-dev mono-devel lua5.1 liblua5.1-0-dev octave2.9 octave2.9-headers php5-cli php5-dev openjdk-6-jdk
+
+If you would rather Sun's JDK for Java development, more recent versions of Ubuntu require the partner repository, eg Lucid Lynx:
+
+    sudo add-apt-repository "deb http://archive.canonical.com/ubuntu lucid partner"
+    sudo apt-get update
+    sudo apt-get install sun-java6-jdk
+
+The following installs languages that require some updating/further work:
+
+    sudo apt-get install python3-dev # Python 3
+    sudo apt-get install python-pip && sudo pip install pep8 # For python style checking (Ubuntu 14.04 - Trusty Tahr and later)
+    sudo apt-get install liballegro4.2-dev
+    sudo apt-get install chicken-bin
+    sudo apt-get install clisp-dev
+    sudo apt-get install gcj # Gnu compiler for Java
+    sudo apt-get install pike7.8-dev
+    #sudo apt-get install mzscheme drscheme # Mzscheme (Ubuntu 10.04 - Lucid Lynx and earlier)
+    sudo apt-get install racket # Mzscheme/Racket # (Ubuntu 10.10 - Maverick Meerkat or later)
+    sudo apt-get install r-base # R language
+    sudo apt-get install ocaml
+    sudo apt-get install ldc # For D language (Ubuntu 10.10 - Maverick Meerkat or later)
+    sudo apt-get install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
+    sudo apt-get install scilab libxml2-dev # For Scilab (Ubuntu 12.04 - Precise Pangolin or later)
+
+To build from the latest cutting edge version using Subversion or Git, take a look at <http://www.swig.org/svn.html>, but simply all that is needed for using Git is:
+
+    git clone https://github.com/swig/swig.git
+    cd swig
+    ./autogen.sh && ./configure && make
+
+To build from the downloaded tarball, for example for swig-2.0.1.tar.gz:
+
+    tar -zxf swig-2.0.1.tar.gz
+    cd swig-2.0.1
+    ./configure && make
+
+Add some additional dependencies for the test-suite:
+
+    sudo apt-get install libboost-dev
+
+To run the entire test-suite (takes a long time):
+
+    make -k check-test-suite
+
+To run the test-suite just for language xxx, replace xxx with one of csharp, java, perl5, python, ruby, tcl etc:
+
+    make check-xxx-test-suite
+
+Further details on how to run the test-suite and write test cases: <http://www.swig.org/Doc3.0/Extending.html#Extending_test_suite>
+
+To run an example, cd into the directory, then run 'make check', for example:
+
+    cd Examples/csharp/class && make check
+    cd Examples/d/class && make check
+    cd Examples/java/class && make check
+    cd Examples/perl5/class && make check
+    cd Examples/python/class && make check
+    cd Examples/ruby/class && make check
+    cd Examples/tcl/class && make check
+    cd Examples/octave/class && make check
+
+Some other useful bits to install if you are developing SWIG...
+
+    sudo apt-get install vim-gnome # Vim editor
+    sudo apt-get install emacs # Emacs editor
+    sudo apt-get install r-base-html r-doc-pdf r-doc-html # For the R language
+    sudo apt-get install valgrind # Fantastic error checking tool
+    sudo apt-get install rapidsvn  # Subversion GUI
+    sudo apt-get install meld # Visual diff and merge tool for use with Subversion
+
+### Building a full release
+
+The full distribution can be built quite easily. This includes building the Windows version on Linux.
+First install the following
+
+    sudo apt-get install mingw32 mingw32-binutils mingw32-runtime wine wput tidy yodl
+
+For the official pdf documentation generation a patched version of htmldoc is required as per instructions in Doc/Manual/margin-left.patch. It adds in some simple CSS support for the pdf document. Alternatively the docs can be built without this by simply installing the unpatched version:
+
+    sudo apt-get install htmldoc
+
+Creating the tarball and the windows zip file is then a matter of running the following where &lt;version&gt; should be replaced by the version number, eg 3.0.2 and &lt;branch&gt; should be replaced by the branch name in Github that you want to build, eg master:
+
+    cd Tools
+    python ./mkdist.py <version> <branch>
+    ./mkwindows.sh <version>
+
+Linux - SUSE
+------------
+
+The Ubuntu guide above can be used except the packages to be installed are different. For openSUSE 13.1, the required packages can be installed as follows:
+
+    sudo zypper install gcc-c++ make pcre-devel autoconf automake libtool bison subversion git-core boost-devel
+    sudo zypper install go guile-devel java-devel lua-devel octave-devel mono-core php5-devel python-devel ruby-devel tcl-devel
+
+Apple OSX
+---------
+
+The following works on OSX Mountain Lion.
+If you don't have Xcode or the Xcode command line tools installed, download and install the "Command Line Tools (OS X Mountain Lion) for Xcode" from <http://developer.apple.com/downloads>. This will install the required C and C++ compilers for building SWIG.
+
+The remaining dependencies rely on using brew - <http://brew.sh>. If you don't have brew installed, run the ruby script to install brew as described at <http://brew.sh> and follow the instructions.
+
+The prerequisites for building SWIG and running tests can be installed by running:
+
+    brew install git automake pcre boost
+
+The dependencies for using Php, Python, Ruby or Tcl as your target language will already be installed. However, if you want wrappers for Lua and Guile run:
+
+    brew install lua guile
+
+If you don't have java installed and you want Java as your target language, type out 'java -version' in a command prompt and you will be prompted to install the Java runtime.
+
+SWIG can now be built and used. Follow the instructions at <http://www.swig.org/svn.html> for downloading and building a development version of SWIG from github. The examples and test-suite can be run as described above for Linux - Ubuntu.
+
+Windows
+-------
+
+Please see the instructions at <http://www.swig.org/Doc3.0/Windows.html> The "Linux - Ubuntu" section also shows how a full Windows build can be easily done on Linux.
