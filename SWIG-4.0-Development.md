@@ -1,9 +1,9 @@
-# SWIG 3.1 Development
-This page is for adding ideas for improvements to the next major SWIG release (SWIG-3.1). SWIG is a volunteer project, so if you have an idea, please volunteer to implement it or find a contributor who can, otherwise it is unlikely to be coded up.
+# SWIG 4.0 Development
+This page is for adding ideas for improvements to the next major SWIG release (SWIG-4.0). SWIG is a volunteer project, so if you have an idea, please volunteer to implement it or find a contributor who can, otherwise it is unlikely to be coded up.
 
-The list of improvements earmarked for SWIG-3.1 are labelled with the [swig-3.1 milestone](https://github.com/swig/swig/milestones/swig-3.1). These are issues or pull requests that introduce too much change for the 3.0.x release series.
+The list of improvements earmarked for SWIG-4.0 are labelled with the [swig-4.0 milestone](https://github.com/swig/swig/milestones/swig-4.0). These are issues or pull requests that introduce too much change for the 3.0.x release series.
 
-The major features for swig-3.1 are covered below.
+The major features for swig-4.0 are covered below.
 ## Doxygen documentation
 C#, Java, Python [#170](https://github.com/swig/swig/pull/170) [gsoc-2012-doxygen](https://github.com/swig/swig/tree/gsoc2012-doxygen). This has currently been reviewed by wsfulton, but could do with tidying up and formatting correctly. Introduces a dependency on the STL.
 
