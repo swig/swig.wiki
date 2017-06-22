@@ -15,7 +15,7 @@ NB: As of 2016-06-13 @vadz is working on merging [the latest version](https://gi
 The minimum version of Python to be supported will change and is discussed in [#701](https://github.com/swig/swig/issues/701).
 
 ### Python 3 stable API support
-If possible, SWIG should generate code using only stable Python 3 API in order to allow reusing modules produced by it with all the different Python 3.x versions. See #1009 for more details.
+If possible, SWIG should generate code using only stable Python 3 API in order to allow reusing modules produced by it with all the different Python 3.x versions. See [#1009](https://github.com/swig/swig/issues/1009) for more details.
 
 ### Simplifying Python options
 There are over 50 command line options for the Python module. The plan is to drastically reduce these. A lot of the reduction will be possible by removing the minimum version of Python supported. The default set of options could be the same as when the optimization flag, ```-O```, is used in swig-3.0.x. The first step towards making this work requires the Python test-suite to support ```-O``` in swig-3.0.x.
