@@ -103,3 +103,7 @@ TODO: list all Python options and which ones will be kept.
 Make `std::vector<>` conform to standard Java containers interface, notably allowing convenient iteration over it using the for-each loop: done in [this PR](https://github.com/swig/swig/pull/842).
 
 There are several other planned improvements to standard containers, see [this comment](https://github.com/swig/swig/pull/670#issuecomment-219358916)
+
+## Go changes
+
+`-cgo` is required since Go 1.5, which is two years old now (Go 1.9 is the current release).  Ian says we should make `-cgo` the default in SWIG 4.0 (https://github.com/swig/swig/issues/1055).
