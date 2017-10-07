@@ -7,7 +7,7 @@ Linux - Ubuntu
 --------------
 
 Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander and are also likely to be suitable for Debian.
-Run the following to get the essential tools to build the SWIG executable from the distribution tarball, eg swig-2.0.1.tar.gz:
+Run the following to get the essential tools to build the SWIG executable from the distribution tarball, eg swig-3.0.12.tar.gz:
 
     sudo apt-get install build-essential libpcre3-dev
 
@@ -65,6 +65,9 @@ The following installs languages that require some updating/further work:
     sudo apt-get install ldc # For D language (Ubuntu 10.10 - Maverick Meerkat or later)
     sudo apt-get install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
     sudo apt-get install scilab libxml2-dev # For Scilab (Ubuntu 12.04 - Precise Pangolin or later)
+    sudo apt-get install nodejs node-gyp # Javascript Node (Ubuntu 14.04 - Trusty Tahr or later)
+    sudo apt-get install libwebkitgtk-dev # Javascript Webkit (Ubuntu 14.04 - Trusty Tahr or later)
+    sudo apt-get install libv8-dev # Javascript v8 (Ubuntu 14.04 - Trusty Tahr or later)
 
 To build from the latest cutting edge version using Subversion or Git, take a look at <http://www.swig.org/svn.html>, but simply all that is needed for using Git is:
 
@@ -72,10 +75,10 @@ To build from the latest cutting edge version using Subversion or Git, take a lo
     cd swig
     ./autogen.sh && ./configure && make
 
-To build from the downloaded tarball, for example for swig-2.0.1.tar.gz:
+To build from the downloaded tarball, for example for swig-3.0.12.tar.gz:
 
-    tar -zxf swig-2.0.1.tar.gz
-    cd swig-2.0.1
+    tar -zxf swig-3.0.12.tar.gz
+    cd swig-3.0.12
     ./configure && make
 
 Add some additional dependencies for the test-suite:
