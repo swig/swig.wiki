@@ -6,7 +6,7 @@ This page contains advice on what to install in order to get the SWIG examples u
 Linux - Ubuntu
 --------------
 
-Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander and are also likely to be suitable for Debian.
+Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander, Trusty Tahr, Xenial Xerus and are also likely to be suitable for Debian.
 Run the following to get the essential tools to build the SWIG executable from the distribution tarball, eg swig-3.0.12.tar.gz:
 
     sudo apt-get install build-essential libpcre3-dev
@@ -15,59 +15,68 @@ If you want to build the SWIG executable from Subversion or Git (ie you are not 
 
     sudo apt-get install autoconf automake libtool bison subversion git
 
+Add some additional dependencies for the test-suite:
+
+    sudo apt-get install libboost-dev
+
 Run the following which installs the languages that SWIG supports best:
 
     #Note: Perl is installed by default
-    sudo apt-get install python-dev
-    sudo apt-get install ruby1.8 ruby1.8-dev
-    sudo apt-get install tcl8.5-dev
-    #sudo apt-get install tcl8.4-dev # (Ubuntu 12.04 - Precise Pangolin and earlier)
-    sudo apt-get install mono-devel # For C#
-    sudo apt-get install lua5.1 liblua5.1-0-dev
+    sudo apt-get install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
+    sudo apt-get install guile-2.0-dev
+    sudo apt-get install nodejs node-gyp # Javascript Node (Ubuntu 14.04 - Trusty Tahr or later)
+    sudo apt-get install lua5.3 liblua5.3-dev
+    sudo apt-get install mono-devel # C#
     sudo apt-get install octave liboctave-dev
-    #sudo apt-get install octave3.2 octave3.2-headers # (Ubuntu 12.04 - Precise Pangolin and earlier)
-    #sudo apt-get install octave2.9 octave2.9-headers # (Ubuntu 11.04 - Natty Narwhal and earlier)
-    sudo apt-get install php5-cli php5-dev
-    sudo apt-get install openjdk-6-jdk # Open JDK for Java (or see below for Sun JDK)
-    sudo apt-get install guile-1.8-dev
+    sudo apt-get install openjdk-9-jdk # Java
+    sudo apt-get install php-cli php-dev
+    sudo apt-get install python-dev
+    sudo apt-get install python3-dev # Python 3
+    sudo apt-get install r-base # R language
+    sudo apt-get install ruby ruby-dev
+    sudo apt-get install scilab libxml2-dev # For Scilab (Ubuntu 12.04 - Precise Pangolin or later)
+    sudo apt-get install tcl8.5-dev
 
-All of the above on Ubuntu Trusty Tahr, use:
+All of the above on Ubuntu Xenial Xerus, use:
 
-    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison git python-dev ruby ruby-dev tcl-dev mono-devel lua5.2 liblua5.2-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev 
+    sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.0-dev nodejs npm lua5.3 liblua5.3-dev mono-devel octave liboctave-dev openjdk-9-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
-All of the above on Ubuntu Raring Ringtail and Saucy Salamander, use:
+For Ubuntu Trusty Tahr, use:
 
-    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison git python-dev ruby ruby-dev tcl-dev mono-devel lua5.1 liblua5.1-0-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev
+    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev python-dev ruby ruby-dev tcl-dev mono-devel lua5.2 liblua5.2-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev 
 
-All of the above on older versions of Ubuntu:
+For Ubuntu Raring Ringtail and Saucy Salamander, use:
 
-    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison subversion python-dev ruby ruby1.8-dev tcl8.4-dev mono-devel lua5.1 liblua5.1-0-dev octave2.9 octave2.9-headers php5-cli php5-dev openjdk-6-jdk
+    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev python-dev ruby ruby-dev tcl-dev mono-devel lua5.1 liblua5.1-0-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev
 
-If you would rather Sun's JDK for Java development, more recent versions of Ubuntu require the partner repository, eg Lucid Lynx:
+For older versions of Ubuntu:
 
-    sudo add-apt-repository "deb http://archive.canonical.com/ubuntu lucid partner"
-    sudo apt-get update
-    sudo apt-get install sun-java6-jdk
+    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison subversion libboost-dev python-dev ruby ruby1.8-dev tcl8.4-dev mono-devel lua5.1 liblua5.1-0-dev octave2.9 octave2.9-headers php5-cli php5-dev openjdk-6-jdk
 
 The following installs languages that require some updating/further work:
 
-    sudo apt-get install python3-dev # Python 3
     sudo apt-get install python-pip && sudo pip install pep8 # For python style checking (Ubuntu 14.04 - Trusty Tahr and later)
     sudo apt-get install liballegro4.2-dev
     sudo apt-get install chicken-bin
     sudo apt-get install clisp-dev
     sudo apt-get install gcj # Gnu compiler for Java
     sudo apt-get install pike7.8-dev
-    #sudo apt-get install mzscheme drscheme # Mzscheme (Ubuntu 10.04 - Lucid Lynx and earlier)
     sudo apt-get install racket # Mzscheme/Racket # (Ubuntu 10.10 - Maverick Meerkat or later)
-    sudo apt-get install r-base # R language
     sudo apt-get install ocaml
     sudo apt-get install ldc # For D language (Ubuntu 10.10 - Maverick Meerkat or later)
-    sudo apt-get install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
-    sudo apt-get install scilab libxml2-dev # For Scilab (Ubuntu 12.04 - Precise Pangolin or later)
-    sudo apt-get install nodejs node-gyp # Javascript Node (Ubuntu 14.04 - Trusty Tahr or later)
     sudo apt-get install libwebkitgtk-dev # Javascript Webkit (Ubuntu 14.04 - Trusty Tahr or later)
     sudo apt-get install libv8-dev # Javascript v8 (Ubuntu 14.04 - Trusty Tahr or later)
+
+Older versions:
+
+    sudo apt-get install lua5.1 liblua5.1-0-dev (Ubuntu 13.04 - Raring Ringtail and earlier)
+    sudo apt-get install mzscheme drscheme # Mzscheme (Ubuntu 10.04 - Lucid Lynx and earlier)
+    sudo apt-get install guile-1.8-dev # (Ubuntu 14.04 - Trusty Tahr and earlier)
+    sudo apt-get install octave2.9 octave2.9-headers # (Ubuntu 11.04 - Natty Narwhal and earlier)
+    sudo apt-get install octave3.2 octave3.2-headers # (Ubuntu 12.04 - Precise Pangolin and earlier)
+    sudo apt-get install php5-cli php5-dev (Ubuntu 14.04 - Trusty Tahr and earlier)
+    sudo apt-get install ruby1.8 ruby1.8-dev (Ubuntu 12.04 - Precise Pangolin and earlier)
+    sudo apt-get install tcl8.4-dev # (Ubuntu 12.04 - Precise Pangolin and earlier)
 
 To build from the latest cutting edge version using Subversion or Git, take a look at <http://www.swig.org/svn.html>, but simply all that is needed for using Git is:
 
@@ -80,10 +89,6 @@ To build from the downloaded tarball, for example for swig-3.0.12.tar.gz:
     tar -zxf swig-3.0.12.tar.gz
     cd swig-3.0.12
     ./configure && make
-
-Add some additional dependencies for the test-suite:
-
-    sudo apt-get install libboost-dev
 
 To run the entire test-suite (takes a long time):
 
