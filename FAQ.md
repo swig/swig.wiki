@@ -617,7 +617,7 @@ public:
 Python example
 ```
 %pythoncode %{
-    // SWIGFactoryHelper is used to build a map from object IDs to class names.
+    # SWIGFactoryHelper is used to build a map from object IDs to class names.
     class SWIGFactoryHelper:
         def __init__(self, this_mod):
             self._id_to_class_name = {}
