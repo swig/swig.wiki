@@ -88,7 +88,7 @@ To build from the downloaded tarball, for example for swig-3.0.12.tar.gz:
 
     tar -zxf swig-3.0.12.tar.gz
     cd swig-3.0.12
-    ./configure && make
+    ./autogen.sh && ./configure && make
 
 To run the entire test-suite (takes a long time):
 
