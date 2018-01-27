@@ -84,11 +84,11 @@ To build from the latest cutting edge version using Subversion or Git, take a lo
     cd swig
     ./autogen.sh && ./configure && make
 
-To build from the downloaded tarball, for example for swig-3.0.12.tar.gz:
+To build from an official release tarball, for example for swig-3.0.12.tar.gz (note that you do not need to run `autogen.sh` when using an unmodified tarball):
 
     tar -zxf swig-3.0.12.tar.gz
     cd swig-3.0.12
-    ./autogen.sh && ./configure && make
+    ./configure && make
 
 To run the entire test-suite (takes a long time):
 
