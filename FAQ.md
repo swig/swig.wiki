@@ -14,7 +14,7 @@
 
 ### Q: When I run SWIG, it complains that it can't find swig.swg. How do I fix this?
 
-In order to generate code, SWIG relies on a library of files known as the SWIG Library. This error message is being caused ecause SWIG is either not installed correctly or is misconfigured so that it can't locate its library files.
+In order to generate code, SWIG relies on a library of files known as the SWIG Library. This error message is being caused because SWIG is either not installed correctly or is misconfigured so that it can't locate its library files.
 
 * Make you sure always do a 'make install' before running SWIG.
 * Make sure you have write permission on the directory where SWIG will be installed (perhaps the installation failed and you didn't notice).
