@@ -26,161 +26,164 @@ Objective-C is an object oriented extension to C which means that other than con
 ### Example use case I: Classes and Functions
 
 #### C++ classes: header file or swig interface
+```cpp
+class Shape {
+  public:
+    Shape() {
+      nshapes++;
+    }
+  virtual~Shape() {
+    nshapes--;
+  };
+  double x, y;
+  void move(double dx, double dy);
+  virtual double area(void) = 0;
+  virtual double perimeter(void) = 0;
+  static int nshapes;
+};
 
-    class Shape { 
-    public:
-    Shape() { nshapes++;}
-    virtual ~Shape() { nshapes--;};
-    double  x, y;   
-    void    move(double dx, double dy);
-    virtual double area(void) = 0;
-    virtual double perimeter(void) = 0;
-    static  int nshapes;
-    };
+class Circle: public Shape {
+  private: double radius;
+  public: Circle(double r): radius(r) {};
+  virtual double area(void);
+  virtual double perimeter(void);
+};
 
-    class Circle : public Shape {
-    private:
-    double radius;
-    public:
-    Circle(double r) : radius(r) { };
-    virtual double area(void);
-    virtual double perimeter(void);
-    };
-
-    class Square : public Shape {
-    private:
-    double width;
-    public:
-    Square(double w) : width(w) { };
-    virtual double area(void);
-    virtual double perimeter(void);
-    };
-
+class Square: public Shape {
+  private: double width;
+  public: Square(double w): width(w) {};
+  virtual double area(void);
+  virtual double perimeter(void);
+};
+```
 #### Generated Obective C interface
 
 The pointer to shape class held in the below class would possibly a var type to allow automatic memory management.
-    @interface ObjShape : NSObject
-    {
+```objc
+@interface ObjShape : NSObject
+{
     Shape* cppObj;
-    }
-    - (double)x;
-    - (double)y;
-    - (void)setX: (double)x;
-    - (void)setY: (double)y;
-    + (int)setNshapes;
-    + (void)nshapes: (int)n;
-    - (double)area;
-    - (void)move: (double)dx dy: (double)dy;
-    - (double)perimeter;
-    @end
+}
+- (double)x;
+- (double)y;
+- (void)setX: (double)x;
+- (void)setY: (double)y;
++ (int)setNshapes;
++ (void)nshapes: (int)n;
+- (double)area;
+- (void)move: (double)dx dy: (double)dy;
+- (double)perimeter;
+@end
 
-    @interface ObjCircle : ObjShape
-    {
+@interface ObjCircle : ObjShape
+{
     Circle* cppObj;
-    }
-    - (double)area;
-    - (double)perimeter;
-    @end
+}
+- (double)area;
+- (double)perimeter;
+@end
 
-    @interface ObjSquare : ObjShape
-    {
+@interface ObjSquare : ObjShape
+{
     Square* cppObj;
-    }
-    - (double)area;
-    - (double)perimeter;
-    @end
-
+}
+- (double)area;
+- (double)perimeter;
+@end
+```
 #### Generated Objective C++ glue code (.mm file)
 
 In the following code, the Conversion functions signify the type conversions for to and fro conversion between C++ and Objective C types.
-    @implementation ObjShape
-    - (double)area {
+```objc
+@implementation ObjShape
+- (double)area {
     return Conversion(cppObj->area());
-    }
-    - (void)move: (double)dx dy: (double)dy {
+}
+- (void)move: (double)dx dy: (double)dy {
     cppObj->move(ConversionToCPP(dx), ConversionToCPP(dy));
-    }
-    - (double)perimeter {
+}
+- (double)perimeter {
     return Conversion(cppObj->perimeter());
-    }
-    - (id)initWithActualType: (Shape*)actualObj {
+}
+- (id)initWithActualType: (Shape*)actualObj {
     self = [super init];
     cppObj = actualObj;
     return self;
-    }
-    - (Shape*)actualType {
+}
+- (Shape*)actualType {
     return cppObj;
-    }
-    - (void)setX: (double)ax {
+}
+- (void)setX: (double)ax {
     cppObj->x = ConversionToCPP(ax);
-    }
-    - (void)setY: (double)ay {
+}
+- (void)setY: (double)ay {
     cppObj->y = ConversionToCPP(ay);
-    }
-    - (double)x  {
+}
+- (double)x  {
     return Conversion(cppObj->x);
-    }
-    - (double)y {
+}
+- (double)y {
     return Conversion(cppObj->y);
-    }
-    + (int)setNshapes {
+}
++ (int)setNshapes {
     return Conversion(Shape::nshapes);
-    }
-    + (void)nshapes: (int)n {
+}
++ (void)nshapes: (int)n {
     Shape::nshapes = ConversionToCPP(n);
-    }
-    @end
+}
+@end
 
-    @implementation ObjCircle
-    - (id)init: (double)r {
+@implementation ObjCircle
+- (id)init: (double)r {
     if (self = [super init]) {
-    cppObj = new Circle(r);
+        cppObj = new Circle(r);
     }
     return self;
-    }
-    - (double)area {
+}
+- (double)area {
     return Conversion(cppObj->area());
-    }
-    - (double)perimeter {
+}
+- (double)perimeter {
     return Conversion(cppObj->perimeter());
-    }
-    - (id)initWithActualType: (Circle*)actualObj {
+}
+- (id)initWithActualType: (Circle*)actualObj {
     self = [super init];
     cppObj = actualObj;
     return self;
-    }
-    - (Circle*)actualType {
+}
+- (Circle*)actualType {
     return cppObj;
-    }
-    @end
+}
+@end
 
-    @implementation ObjSquare
-    - (id)init: (double)w {
+@implementation ObjSquare
+- (id)init: (double)w {
     if (self = [super init]) {
-    cppObj = new Square(w);
+        cppObj = new Square(w);
     }
     return self;
-    }
-    - (double)area {
-        return Conversion(cppObj->area());
-    }
-    - (double)perimeter {
-        return Conversion(cppObj->perimeter());
-    }
-    - (id)initWithActualType: (Square*)actualObj {
-        self = [super init];
-        cppObj = actualObj;
-        return self;
-    }
-    - (Square*)actualType {
-        return cppObj;
-    }
-    @end
-
+}
+- (double)area {
+    return Conversion(cppObj->area());
+}
+- (double)perimeter {
+    return Conversion(cppObj->perimeter());
+}
+- (id)initWithActualType: (Square*)actualObj {
+    self = [super init];
+    cppObj = actualObj;
+    return self;
+}
+- (Square*)actualType {
+    return cppObj;
+}
+@end
+```
 #### Client side usage
 
-    int main(int argc, char* argv[]) 
-    {
+```objc
+int main(int argc, char* argv[])
+{
     ObjCircle *c = [[ObjCircle alloc] init: 3];
     ObjSquare *s = [[ObjSquare alloc] init: 30];
     Shape *sc = c;
@@ -190,71 +193,75 @@ In the following code, the Conversion functions signify the type conversions for
     [circle release];
     [square release];
     return 0;
-    }
+}
+```
 
 ### Example use case II: Exception Handling
 
 It is possible to throw an Objective C Exception from Objective C++ code directly. Having a sneak look at the SWIG documentation, it appears that SWIG would be able to associate catch handlers with functions with the throw clause and using the %catches, %exception feature. The conversion of some c++ exception could be done as shown in the simple example below:
 
 #### Test class and exception
-
-    class MyException {};
-    class ExceptionTest {
-    public:
+```objc
+class MyException {};
+class ExceptionTest {
+public:
     ExceptionTest() {}
     ~ExceptionTest() {}
     void funct() throw(MyException)
-    };
+};
+```
 
 #### Objective C generated code
+```objc
+@interface ObjCMyException: NSException //just like wrapper objects this would hold the pointer to the original cpp object
+@end
 
-    @interface ObjCMyException: NSException //just like wrapper objects this would hold the pointer to the original cpp object
-    @end
-
-    @interface ObjCExceptionTest: NSObject {
+@interface ObjCExceptionTest: NSObject {
     ExceptionTest *cppObj;
-    }
-    - (id)init;
-    - (void)dealloc;
-    - (void)funct;
-    @end
+}
+- (id)init;
+- (void)dealloc;
+- (void)funct;
+@end
 
-    @implementation ObjCExceptionTest: NSObject
-    - (id)init {...}
-    - (void)dealloc {...}
-    - (void)funct {
+@implementation ObjCExceptionTest: NSObject
+- (id)init {...}
+- (void)dealloc {...}
+- (void)funct {
     id anyException = nil; //id: obj-c equivalent of void*
     @try {
-
-    try {  
-    cppObj->funct();  //In most cases this would also involve some objc++ code for type conversion which can throw NSException
-    } catch(MyException *e) {
-    ObjCMyException *ex = Conversion(e);
-    anyException = ex;
-    } catch (...) { //default handling
-    anyException = [NSException exceptionWithName: @"UnknownException" reason: @"" userInfo: NULL];
+        
+        try {
+            cppObj->funct();  //In most cases this would also involve some objc++ code for type conversion which can throw NSException
+        } catch(MyException *e) {
+            ObjCMyException *ex = Conversion(e);
+            anyException = ex;
+        } catch (...) { //default handling
+            anyException = [NSException exceptionWithName: @"UnknownException" reason: @"" userInfo: NULL];
+        }
     }
-    }
-
+    
     @catch(NSException *ex) {
-    anyException = ex;
+        anyException = ex;
     }
     @finally {
-    @throw anyException; //throw the caught exception to the client code
+        @throw anyException; //throw the caught exception to the client code
     }
-    }
+}
 
-    @end
+@end
+```
 
 #### Handling Code
-
-    ObjCExceptionTest* ext = [[ObjCExceptionTest alloc] init];
-    @try {
+```objc
+ObjCExceptionTest* ext = [[ObjCExceptionTest alloc] init];
+@try {
     [ext funct];
-    }@catch (ObjCMyException *ex) {
+}@catch (ObjCMyException *ex) {
     print("Caught exception %@",ex);
-    }
-    [ext release];
+}
+[ext release];
+```
 
 Motivation
 ----------
@@ -289,4 +296,3 @@ About Me
 --------
 
 I am 26 years old and native of Ambala, a pleasant small town in Haryana, India. I am currently enrolled in the Masters of Science program at University of Minnesota - Twin Cities, Computer Science department in Minneapolis, Minnesota with research interests in Programming languages and Human Computer Interaction on Mobile phones. More information about me can be obtained at my homepage - ashishs99.googlepages.com. My IRC name on \#swig-gsoc is ashishs99 and my email address is ashishs99@gmail.com.
-
