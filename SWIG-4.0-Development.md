@@ -7,12 +7,12 @@ The major features for swig-4.0 are covered below.
 ## Doxygen documentation
 C#, Java, Python [#170](https://github.com/swig/swig/pull/170) [gsoc-2012-doxygen](https://github.com/swig/swig/tree/gsoc2012-doxygen). This has currently been reviewed by wsfulton, but could do with tidying up and formatting correctly. Introduces a dependency on the STL.
 
-NB: As of 2016-06-13 @vadz is working on merging [the latest version](https://github.com/vadz/swig/tree/doxygen/) of this branch with the (almost) latest master, please contact or post to the list to avoid work duplication.
+Doxygen support was merged into master on 2018-06-07.
 
 ## Python improvements
 
 ### Minimum Python version support
-The minimum version of Python to be supported is Python 2.7 and Python >= 3.4 (as discussed in [#701](https://github.com/swig/swig/issues/701)).
+The minimum version of Python to be supported is Python 2.7 and Python >= 3.2 (as discussed in [#701](https://github.com/swig/swig/issues/701)).
 
 ### Python 3 stable API support
 If possible, SWIG should generate code using only stable Python 3 API in order to allow reusing modules produced by it with all the different Python 3.x versions. See [#1009](https://github.com/swig/swig/issues/1009) for more details.
@@ -25,9 +25,10 @@ This branch: https://github.com/mromberg/swig/tree/optimize
 contains all the pull requests for getting -O to pass all tests.  The individual fixes are done as separate pull requests (which have comments and discussion).  The pull requests are:
 - [#724](https://github.com/swig/swig/pull/724) - merged in for swig-3.0.11 release
 - [#721](https://github.com/swig/swig/pull/721) - superceded by [86fd5c](https://github.com/swig/swig/commit/86fd5c98583936c4ea25caf341ec30d2379d05e7) and merged in for swig-3.0.11
-- [#718](https://github.com/swig/swig/pull/718)
+- [#718](https://github.com/swig/swig/pull/718) - fixed for swig-4.0.0
 - [#711](https://github.com/swig/swig/pull/711) - superceded by [#730](https://github.com/swig/swig/pull/730) (see below)
 - [#730](https://github.com/swig/swig/pull/730) - merged in for swig-3.0.11 release
+- [#1293](https://github.com/swig/swig/issues/1293) - work in progress
 
 ### Python command line options
 | Option  | Description |
@@ -88,21 +89,11 @@ contains all the pull requests for getting -O to pass all tests.  The individual
 | -builtin        | python built-in types |
 | -relativeimport | Use relative imports |
 
-### Features supported by python.cxx
-This table is incomplete
-
-| Option  | Description |
-| :-------------- | :------------- |
-| nondynamic | #719 proposes removal |
-
-
-TODO: list all Python options and which ones will be kept.
-
 ## Better standard containers typemaps for Java
 
 Make `std::vector<>` conform to standard Java containers interface, notably allowing convenient iteration over it using the for-each loop: done in [this PR](https://github.com/swig/swig/pull/842).
 
-There are several other planned improvements to standard containers, see [this comment](https://github.com/swig/swig/pull/670#issuecomment-219358916)
+There are several other planned improvements to standard containers, see [this comment](https://github.com/swig/swig/pull/670#issuecomment-219358916).
 
 ## Go changes
 
