@@ -26,6 +26,7 @@ contains all the pull requests for getting -O to pass all tests.  The individual
 - [#711](https://github.com/swig/swig/pull/711) - superceded by [#730](https://github.com/swig/swig/pull/730) (see below)
 - [#730](https://github.com/swig/swig/pull/730) - merged in for swig-3.0.11 release
 - [#1293](https://github.com/swig/swig/issues/1293) - fixed for swig-4.0.0
+
 This work was completed on 10 Aug 2018 when #1298 was fixed.
 
 ### Python command line options
