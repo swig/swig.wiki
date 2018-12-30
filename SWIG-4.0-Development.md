@@ -17,7 +17,7 @@ The minimum version of Python to be supported is Python 2.7 and Python >= 3.2 (a
 ### Simplifying Python options
 There are over 50 command line options for the Python module, many of which are essentially undocumented. The plan is to drastically reduce these, and to ensure that the remaining options are actually properly documented. A lot of the reduction will be possible by removing the minimum version of Python supported. The default set of options could be the same as when the optimization flag, ```-O```, is used in swig-3.0.x. The first step towards making this work requires the Python test-suite to support ```-O``` in swig-3.0.x.
 
-### Support for -O in python test-suite
+#### Support for -O in python test-suite
 This branch: https://github.com/mromberg/swig/tree/optimize
 contains all the pull requests for getting -O to pass all tests.  The individual fixes are done as separate pull requests (which have comments and discussion).  The pull requests are:
 - [#724](https://github.com/swig/swig/pull/724) - merged in for swig-3.0.11 release
@@ -29,14 +29,16 @@ contains all the pull requests for getting -O to pass all tests.  The individual
 
 This work was completed on 10 Aug 2018 when #1298 was fixed.
 
-### Python command line options
-[#1340](https://github.com/swig/swig/issues/1340) is tracking the progress of all the Python options and whether they should be removed. Work is in progress.
+#### Python command line options
+[#1340](https://github.com/swig/swig/issues/1340) is tracking the progress of all the Python options and whether they should be removed.
+
+This work was completed on 18 Dec 2018 when [#1340](https://github.com/swig/swig/issues/1340) was fixed.
 
 ## Better standard containers typemaps for Java
 
-Make `std::vector<>` conform to standard Java containers interface, notably allowing convenient iteration over it using the for-each loop: done in [this PR](https://github.com/swig/swig/pull/842).
+Make `std::vector<>` conform to standard Java containers interface, notably allowing convenient iteration over it using the for-each loop: done in [#842](https://github.com/swig/swig/pull/842).
 
-There are several other planned improvements to standard containers, see [this comment](https://github.com/swig/swig/pull/670#issuecomment-219358916).
+There are several other planned improvements to standard containers, see [this comment](https://github.com/swig/swig/pull/670#issuecomment-219358916) and [#1356](https://github.com/swig/swig/pull/1356).
 
 ## Go changes
 
