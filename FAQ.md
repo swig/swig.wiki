@@ -313,6 +313,7 @@ with the binary SWIG for windows do the following:
     # /local/include contains tcl.h, /local/lib libtcl84.a
     > gcc -shared example_wrap.o -L/local/lib/ -ltcl84 -o example.dll
 
+The Windows and MinGW version of Python requires extension dlls to have the .pyd suffix. The DLL should also have an underscore prefix, so the output name would be _example.pyd when using ` %module example`.
 
 ### Q: Can I use a single libZZZ.so file for multiple language support?
 
