@@ -6,20 +6,20 @@ This page contains advice on what to install in order to get the SWIG examples u
 Linux - Ubuntu
 --------------
 
-Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander, Trusty Tahr, Xenial Xerus and are also likely to be suitable for Debian.
-Run the following to get the essential tools to build the SWIG executable from the distribution tarball, eg swig-3.0.12.tar.gz:
+Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander, Trusty Tahr, Xenial Xerus, Bionic Beaver and are also likely to be suitable for Debian.
+Run the following to get the essential tools to build the SWIG executable from the distribution tarball, eg swig-4.0.0.tar.gz:
 
     sudo apt-get install build-essential libpcre3-dev
 
-If you want to build the SWIG executable from Subversion or Git (ie you are not using the distribution tarball) run the following in addition to the above:
+If you want to build the SWIG executable from Git (ie you are not using the distribution tarball) run the following in addition to the above:
 
-    sudo apt-get install autoconf automake libtool bison subversion git
+    sudo apt-get install autoconf automake libtool bison git
 
 Add some additional dependencies for the test-suite:
 
     sudo apt-get install libboost-dev
 
-Run the following which installs the languages that SWIG supports best:
+Run the following which installs the languages that have supported status:
 
     #Note: Perl is installed by default
     sudo apt-get install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
@@ -28,16 +28,20 @@ Run the following which installs the languages that SWIG supports best:
     sudo apt-get install lua5.3 liblua5.3-dev
     sudo apt-get install mono-devel # C#
     sudo apt-get install octave liboctave-dev
-    sudo apt-get install openjdk-9-jdk # Java
+    sudo apt-get install default-jdk-headless # Java
     sudo apt-get install php-cli php-dev
     sudo apt-get install python-dev
-    sudo apt-get install python3-dev # Python 3
+    sudo apt-get install python3-dev 2to3 # Python 3
     sudo apt-get install r-base # R language
     sudo apt-get install ruby ruby-dev
     sudo apt-get install scilab libxml2-dev # For Scilab (Ubuntu 12.04 - Precise Pangolin or later)
-    sudo apt-get install tcl8.5-dev
+    sudo apt-get install tcl-dev
 
-All of the above on Ubuntu Xenial Xerus, use:
+All of the above on Ubuntu Bionic Beaver, use:
+
+    sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.0-dev            lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev 2to3 r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+
+For Ubuntu Xenial Xerus, use:
 
     sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.0-dev nodejs npm lua5.3 liblua5.3-dev mono-devel octave liboctave-dev openjdk-9-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
@@ -53,14 +57,9 @@ For older versions of Ubuntu:
 
     sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison subversion libboost-dev python-dev ruby ruby1.8-dev tcl8.4-dev mono-devel lua5.1 liblua5.1-0-dev octave2.9 octave2.9-headers php5-cli php5-dev openjdk-6-jdk
 
-The following installs languages that require some updating/further work:
+The following installs a few other useful packages and languages that have experimental status:
 
     sudo apt-get install python-pip && sudo pip install pep8 # For python style checking (Ubuntu 14.04 - Trusty Tahr and later)
-    sudo apt-get install liballegro4.2-dev
-    sudo apt-get install chicken-bin
-    sudo apt-get install clisp-dev
-    sudo apt-get install gcj # Gnu compiler for Java
-    sudo apt-get install pike7.8-dev
     sudo apt-get install racket # Mzscheme/Racket # (Ubuntu 10.10 - Maverick Meerkat or later)
     sudo apt-get install ocaml
     sudo apt-get install ldc # For D language (Ubuntu 10.10 - Maverick Meerkat or later)
@@ -78,16 +77,16 @@ Older versions:
     sudo apt-get install ruby1.8 ruby1.8-dev (Ubuntu 12.04 - Precise Pangolin and earlier)
     sudo apt-get install tcl8.4-dev # (Ubuntu 12.04 - Precise Pangolin and earlier)
 
-To build from the latest cutting edge version using Subversion or Git, take a look at <http://www.swig.org/svn.html>, but simply all that is needed for using Git is:
+To build from the latest cutting edge version using Git, take a look at <http://www.swig.org/svn.html>, but simply all that is needed is:
 
     git clone https://github.com/swig/swig.git
     cd swig
     ./autogen.sh && ./configure && make
 
-To build from an official release tarball, for example for swig-3.0.12.tar.gz (note that you do not need to run `autogen.sh` when using an unmodified tarball):
+To build from an official release tarball, for example for swig-4.0.0.tar.gz (note that you do not need to run `autogen.sh` when using an unmodified tarball):
 
-    tar -zxf swig-3.0.12.tar.gz
-    cd swig-3.0.12
+    tar -zxf swig-4.0.0.tar.gz
+    cd swig-4.0.0
     ./configure && make
 
 To run the entire test-suite (takes a long time):
@@ -98,7 +97,7 @@ To run the test-suite just for language xxx, replace xxx with one of csharp, jav
 
     make check-xxx-test-suite
 
-Further details on how to run the test-suite and write test cases: <http://www.swig.org/Doc3.0/Extending.html#Extending_test_suite>
+Further details on how to run the test-suite and write test cases: <http://www.swig.org/Doc4.0/Extending.html#Extending_test_suite>
 
 To run an example, cd into the directory, then run 'make check', for example:
 
@@ -117,8 +116,7 @@ Some other useful bits to install if you are developing SWIG...
     sudo apt-get install emacs # Emacs editor
     sudo apt-get install r-base-html r-doc-pdf r-doc-html # For the R language
     sudo apt-get install valgrind # Fantastic error checking tool
-    sudo apt-get install rapidsvn  # Subversion GUI
-    sudo apt-get install meld # Visual diff and merge tool for use with Subversion
+    sudo apt-get install meld # Visual diff and merge tool
 
 ### Building a full release
 
@@ -168,4 +166,4 @@ SWIG can now be built and used. Follow the instructions at <http://www.swig.org/
 Windows
 -------
 
-Please see the instructions at <http://www.swig.org/Doc3.0/Windows.html> The "Linux - Ubuntu" section also shows how a full Windows build can be easily done on Linux.
+Please see the instructions at <http://www.swig.org/Doc4.0/Windows.html> The "Linux - Ubuntu" section also shows how a full Windows build can be easily done on Linux.
