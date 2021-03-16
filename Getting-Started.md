@@ -22,24 +22,31 @@ Add some additional dependencies for the test-suite:
 Run the following which installs the languages that have supported status:
 
     #Note: Perl is installed by default
-    sudo apt-get install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
-    sudo apt-get install guile-2.0-dev
-    sudo apt-get install nodejs node-gyp # Javascript Node (Ubuntu 14.04 - Trusty Tahr or later)
-    sudo apt-get install lua5.3 liblua5.3-dev
-    sudo apt-get install mono-devel # C#
-    sudo apt-get install octave liboctave-dev
-    sudo apt-get install default-jdk-headless # Java
-    sudo apt-get install php-cli php-dev
-    sudo apt-get install python-dev
-    sudo apt-get install python3-dev 2to3 # Python 3
-    sudo apt-get install r-base # R language
-    sudo apt-get install ruby ruby-dev
-    sudo apt-get install scilab libxml2-dev # For Scilab (Ubuntu 12.04 - Precise Pangolin or later)
-    sudo apt-get install tcl-dev
+    sudo apt install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
+    sudo apt install guile-2.0-dev
+    sudo apt install nodejs node-gyp # Javascript Node (Ubuntu 14.04 - Trusty Tahr or later)
+    sudo apt install libwebkit2gtk-4.0-dev # Javascript JSC (Ubuntu 20.04 - Focal Fossa)
+    sudo apt install lua5.3 liblua5.3-dev
+    sudo apt install mono-devel # C#
+    sudo apt install octave liboctave-dev
+    sudo apt install default-jdk-headless # Java
+    sudo apt install php-cli php-dev
+    sudo apt install python-dev
+    sudo apt install python3-dev # Python 3 
+    sudo apt install r-base # R language
+    sudo apt install ruby ruby-dev
+    sudo apt install scilab libxml2-dev # For Scilab (Ubuntu 12.04 - Precise Pangolin or later)
+    sudo apt install tcl-dev
 
-All of the above on Ubuntu Bionic Beaver, use:
+One line installs for all of the above...
 
-    sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.0-dev            lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev 2to3 r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+For Ubuntu Focal Fossa, use:
+
+    sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev nodejs node-gyp libwebkit2gtk-4.0-dev            lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+
+For Ubuntu Bionic Beaver, use:
+
+    sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.0-dev            lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 For Ubuntu Xenial Xerus, use:
 
@@ -59,18 +66,18 @@ For older versions of Ubuntu:
 
 The following installs a few other useful packages and languages that have experimental status:
 
-    sudo apt-get install python-pip && sudo pip install pep8 # For python style checking (Ubuntu 14.04 - Trusty Tahr and later)
-    sudo apt-get install racket # Mzscheme/Racket # (Ubuntu 10.10 - Maverick Meerkat or later)
-    sudo apt-get install ocaml
-    sudo apt-get install ldc # For D language (Ubuntu 10.10 - Maverick Meerkat or later)
-    sudo apt-get install libwebkitgtk-dev # Javascript Webkit (Ubuntu 14.04 - Trusty Tahr or later)
-    sudo apt-get install libv8-dev # Javascript v8 (Ubuntu 14.04 - Trusty Tahr or later)
+    sudo apt install python3-pip && sudo pip3 install pycodestyle # For python style checking (Ubuntu 18.04 - Bionic Beaver and later)
+    sudo apt install racket # Mzscheme/Racket # (Ubuntu 10.10 - Maverick Meerkat or later)
+    sudo apt install ocaml camlp4
+    sudo apt install ldc # For D language (Ubuntu 10.10 - Maverick Meerkat or later)
 
 Older versions:
 
     sudo apt-get install lua5.1 liblua5.1-0-dev (Ubuntu 13.04 - Raring Ringtail and earlier)
     sudo apt-get install mzscheme drscheme # Mzscheme (Ubuntu 10.04 - Lucid Lynx and earlier)
     sudo apt-get install guile-1.8-dev # (Ubuntu 14.04 - Trusty Tahr and earlier)
+    sudo apt-get install libwebkitgtk-dev # Javascript JSC (Ubuntu 14.04 - Trusty Tahr or later)
+    sudo apt-get install libv8-dev # Javascript v8 (Ubuntu 14.04 - Trusty Tahr to Ubuntu 18.04 - Bionic Beaver). Superceded by libnode-dev.
     sudo apt-get install octave2.9 octave2.9-headers # (Ubuntu 11.04 - Natty Narwhal and earlier)
     sudo apt-get install octave3.2 octave3.2-headers # (Ubuntu 12.04 - Precise Pangolin and earlier)
     sudo apt-get install php5-cli php5-dev (Ubuntu 14.04 - Trusty Tahr and earlier)
@@ -112,7 +119,7 @@ To run an example, cd into the directory, then run 'make check', for example:
 
 Some other useful bits to install if you are developing SWIG...
 
-    sudo apt-get install vim-gnome # Vim editor
+    sudo apt-get install vim-gtk3 # Vim editor
     sudo apt-get install emacs # Emacs editor
     sudo apt-get install r-base-html r-doc-pdf r-doc-html # For the R language
     sudo apt-get install valgrind # Fantastic error checking tool
