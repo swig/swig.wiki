@@ -150,20 +150,6 @@ For C++:
 
 You may need to add "-lCstd" before "-lCrun" if you use the C++ standard library.
 
-### Q: How do I create shared libraries for Irix?
-
-With mipspro compilers, you can do:
-
-    cc -n32 -DPIC  -c foo.c
-    cc -n32 -shared foo.o -o libfoo.so
-
-For C++:
-
-    CC -n32 -ptused -DPIC -c foo.cxx
-    CC -n32 -shared foo.o -o libfoo.so
-
-Note: in order for extension modules to work, they need to be compiled with the same linking options as the target language. For example, if you have compiled Python using -n32, then extension modules should use -n32. It is generally not possible to mix linking formats in the same application. For example, a module compiled with -o32 can't be dynamically loaded into an -n32 application.
-
 ### Q: How do I create shared libraries for HPUX?
 
 HP-UX supports dynamically loadable libraries (shared libraries). Shared libraries end with the suffix .sl. On Itanium systems, they end with the suffix .so.
