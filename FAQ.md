@@ -26,7 +26,7 @@ If you have no idea where SWIG is looking for its files, try typing this to disp
     /r0/beazley/Projects/lib/swig1.3
     $
 
-As a temporary fix, you can set the SWIG_LIB environment ariable. However, it's probably better to just recompile SWIG with the right setting.
+As a temporary fix, you can set the SWIG_LIB environment variable. However, it's probably better to just recompile SWIG with the right setting.
 
 ### Q: How do I install SWIG in a directory other than /usr/local/...?
 
