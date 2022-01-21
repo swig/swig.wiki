@@ -6,10 +6,12 @@ This page contains advice on what to install in order to get the SWIG examples u
 Linux - Ubuntu
 --------------
 
-Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander, Trusty Tahr, Xenial Xerus, Bionic Beaver and are also likely to be suitable for Debian.
+Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander, Trusty Tahr, Xenial Xerus, Bionic Beaver, Focal Fossa and are also likely to be suitable for Debian.
 Run the following to get the essential tools to build the SWIG executable from the distribution tarball, eg swig-4.0.0.tar.gz:
 
-    sudo apt-get install build-essential libpcre3-dev
+    sudo apt-get install build-essential libpcre2-dev libpcre3-dev
+
+Note that libpcre2-dev is needed for swig-4.1.0 and later and libpcre3-dev is for prior versions.
 
 If you want to build the SWIG executable from Git (ie you are not using the distribution tarball) run the following in addition to the above:
 
@@ -42,7 +44,7 @@ One line installs for all of the above...
 
 For Ubuntu Focal Fossa, use:
 
-    sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev nodejs node-gyp libwebkit2gtk-4.0-dev            lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev nodejs node-gyp libwebkit2gtk-4.0-dev            lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 For Ubuntu Bionic Beaver, use:
 
@@ -50,19 +52,19 @@ For Ubuntu Bionic Beaver, use:
 
 For Ubuntu Xenial Xerus, use:
 
-    sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.0-dev nodejs npm lua5.3 liblua5.3-dev mono-devel octave liboctave-dev openjdk-9-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.0-dev nodejs npm lua5.3 liblua5.3-dev mono-devel octave liboctave-dev openjdk-9-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 For Ubuntu Trusty Tahr, use:
 
-    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev python-dev ruby ruby-dev tcl-dev mono-devel lua5.2 liblua5.2-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev 
+    sudo apt-get install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev python-dev ruby ruby-dev tcl-dev mono-devel lua5.2 liblua5.2-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev 
 
 For Ubuntu Raring Ringtail and Saucy Salamander, use:
 
-    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev python-dev ruby ruby-dev tcl-dev mono-devel lua5.1 liblua5.1-0-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev
+    sudo apt-get install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev python-dev ruby ruby-dev tcl-dev mono-devel lua5.1 liblua5.1-0-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev
 
 For older versions of Ubuntu:
 
-    sudo apt-get install build-essential libpcre3-dev autoconf automake libtool bison subversion libboost-dev python-dev ruby ruby1.8-dev tcl8.4-dev mono-devel lua5.1 liblua5.1-0-dev octave2.9 octave2.9-headers php5-cli php5-dev openjdk-6-jdk
+    sudo apt-get install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison subversion libboost-dev python-dev ruby ruby1.8-dev tcl8.4-dev mono-devel lua5.1 liblua5.1-0-dev octave2.9 octave2.9-headers php5-cli php5-dev openjdk-6-jdk
 
 The following installs a few other useful packages and languages that have experimental status:
 
@@ -147,8 +149,10 @@ Linux - SUSE
 
 The Ubuntu guide above can be used except the packages to be installed are different. For openSUSE 13.1, the required packages can be installed as follows:
 
-    sudo zypper install gcc-c++ make pcre-devel autoconf automake libtool bison subversion git-core boost-devel
+    sudo zypper install gcc-c++ make pcre-devel pcre2-devel autoconf automake libtool bison subversion git-core boost-devel
     sudo zypper install go guile-devel java-devel lua-devel octave-devel mono-core php5-devel python-devel ruby-devel tcl-devel
+
+Note that pcre2-devel is needed for swig-4.1.0 and later and pcre-devel is for prior versions.
 
 Apple OSX
 ---------
@@ -160,7 +164,9 @@ The remaining dependencies rely on using brew - <http://brew.sh>. If you don't h
 
 The prerequisites for building SWIG and running tests can be installed by running:
 
-    brew install git automake pcre boost
+    brew install git automake pcre pcre2 boost
+
+Note that pcre2 is needed for swig-4.1.0 and later and pcre is for prior versions.
 
 The dependencies for using Php, Python, Ruby or Tcl as your target language will already be installed. However, if you want wrappers for Lua and Guile run:
 
