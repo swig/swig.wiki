@@ -179,4 +179,4 @@ SWIG can now be built and used. Follow the instructions at <http://www.swig.org/
 Windows
 -------
 
-Please see the instructions at <http://www.swig.org/Doc4.0/Windows.html>.
+Please see the instructions at <http://www.swig.org/Doc4.0/Windows.html>. Also see [Building a full release](#building-a-full-release) above for the `mkwindows.sh` script that is used to build the official Windows release.
