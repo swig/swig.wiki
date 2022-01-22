@@ -179,4 +179,4 @@ SWIG can now be built and used. Follow the instructions at <http://www.swig.org/
 Windows
 -------
 
-Please see the instructions at <http://www.swig.org/Doc4.0/Windows.html> The "Linux - Ubuntu" section also shows how a full Windows build can be easily done on Linux.
+Please see the instructions at <http://www.swig.org/Doc4.0/Windows.html>.
