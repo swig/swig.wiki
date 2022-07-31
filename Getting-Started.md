@@ -27,13 +27,13 @@ Run the following which installs the languages that have supported status:
     sudo apt install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
     sudo apt install guile-2.0-dev
     sudo apt install nodejs node-gyp # Javascript Node (Ubuntu 14.04 - Trusty Tahr or later)
-    sudo apt install libwebkit2gtk-4.0-dev # Javascript JSC (Ubuntu 20.04 - Focal Fossa)
+    sudo apt install libwebkit2gtk-4.0-dev # Javascript JSC (Ubuntu 20.04 - Focal Fossa or later)
     sudo apt install lua5.3 liblua5.3-dev
     sudo apt install mono-devel # C#
     sudo apt install octave liboctave-dev
     sudo apt install default-jdk-headless # Java
     sudo apt install php-cli php-dev
-    sudo apt install python-dev
+    sudo apt install python-dev # Python 2 (no longer available from Ubuntu 22.04 - Jammy Jellyfish)
     sudo apt install python3-dev # Python 3 
     sudo apt install r-base # R language
     sudo apt install ruby ruby-dev
@@ -42,9 +42,13 @@ Run the following which installs the languages that have supported status:
 
 One line installs for all of the above...
 
+For Ubuntu Jammy Jellyfish, use:
+
+    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev nodejs node-gyp libwebkit2gtk-4.0-dev lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+
 For Ubuntu Focal Fossa, use:
 
-    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev nodejs node-gyp libwebkit2gtk-4.0-dev            lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev nodejs node-gyp libwebkit2gtk-4.0-dev lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 For Ubuntu Bionic Beaver, use:
 
