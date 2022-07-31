@@ -25,7 +25,7 @@ Run the following which installs the languages that have supported status:
 
     #Note: Perl is installed by default
     sudo apt install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
-    sudo apt install guile-2.0-dev
+    sudo apt install guile-2.2-dev (Ubuntu 18.04 - Bionic Beaver or later)
     sudo apt install nodejs node-gyp # Javascript Node (Ubuntu 14.04 - Trusty Tahr or later)
     sudo apt install libwebkit2gtk-4.0-dev # Javascript JSC (Ubuntu 20.04 - Focal Fossa or later)
     sudo apt install lua5.3 liblua5.3-dev
@@ -52,7 +52,7 @@ For Ubuntu Focal Fossa, use:
 
 For Ubuntu Bionic Beaver, use:
 
-    sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.0-dev            lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+    sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev            lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 For Ubuntu Xenial Xerus, use:
 
