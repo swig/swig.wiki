@@ -136,7 +136,7 @@ Some other useful bits to install if you are developing SWIG...
 The full distribution can be built quite easily. This includes building the Windows version on Linux.
 First install the following
 
-    sudo apt-get install htmldoc mingw32 mingw32-binutils mingw32-runtime wine wput tidy yodl
+    sudo apt-get install htmldoc mingw-w64 wine wput tidy yodl
 
 For the official pdf documentation generation wkhtmltopdf patched with qt is required as per instructions in Doc/Manual/Makefile.
 
