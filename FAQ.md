@@ -229,9 +229,19 @@ Then just add your source and header files to the project and build.
 
 You may also want to insert your interface file and specify how Visual C++ shall compile it In Project settings -> Custom build.
 
-    Enter "SWIG" in the description field.
-    Enter "swig -<script language> <other options> -o $(ProjDir)\$(InputName)_wrap.c $(InputPath)" in the "Build command(s)" field
-    Enter "$(ProjDir)\$(InputName)_wrap.c" in the "Output files(s)" field.
+Enter "`SWIG`" in the description field.
+
+Enter:
+```
+swig -<script language> <other options> -o $(ProjDir)\$(InputName)_wrap.c $(InputPath)
+```
+in the "Build command(s)" field.
+
+Enter:
+```
+$(ProjDir)\$(InputName)_wrap.c
+```
+in the "Output files(s)" field.
 
 With Microsoft Visual C++ 7.0 (Version 2002):
 
