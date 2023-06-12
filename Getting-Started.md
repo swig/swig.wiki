@@ -70,6 +70,16 @@ For older versions of Ubuntu:
 
     sudo apt-get install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison subversion libboost-dev python-dev ruby ruby1.8-dev tcl8.4-dev mono-devel lua5.1 liblua5.1-0-dev octave2.9 octave2.9-headers php5-cli php5-dev openjdk-6-jdk
 
+Bison may need to be built from source for swig-4.2 and later if using an old version of Ubuntu. bison-3.5 or later is required in turn is needed as the distro supplied versions of bison for Ubuntu 18.04 - Bionic Beaver and earlier have versions which are too old. The commands below build and install bison-3.5.1 from the Ubuntu Focal 20.04 source package repo: https://packages.ubuntu.com/source/focal/bison and worked on Ubuntu Bionic 18.04. Versions of bison even newer than bison-3.5 require autotool upgrades, which is even more challenging.
+
+    sudo apt-get -y remove bison # remove old version if present
+    sudo apt-get -y install dpkg-dev help2man
+    wget http://archive.ubuntu.com/ubuntu/pool/main/b/bison/bison_3.5.1+dfsg-1.dsc http://archive.ubuntu.com/ubuntu/pool/main/b/bison/bison_3.5.1+dfsg.orig.tar.xz http://archive.ubuntu.com/ubuntu/pool/main/b/bison/bison_3.5.1+dfsg-1.debian.tar.xz
+    dpkg-source -x bison_3.5.1+dfsg-1.dsc
+    cd bison-3.5.1+dfsg/
+    dpkg-buildpackage -rfakeroot -b -d --no-sign
+    sudo dpkg -i ../bison_3.5.1+dfsg-1_amd64.deb
+
 The following installs a few other useful packages and languages that have experimental status:
 
     sudo apt install python3-pip && sudo pip3 install pycodestyle # For python style checking (Ubuntu 18.04 - Bionic Beaver and later)
