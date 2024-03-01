@@ -676,7 +676,7 @@ Sets the "oldnodefault" feature to "1".
 Defined: swig.swg<br />
 Documentation: '''UNDOCUMENTED'''
 
-Sets the the "ref" feature to "1".
+Sets the "ref" feature to "1".
 
 -----
 
