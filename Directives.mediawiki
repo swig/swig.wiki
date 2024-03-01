@@ -671,24 +671,6 @@ Sets the "oldnodefault" feature to "1".
 
 -----
 
-'''%readonly'''
-
-Defined: swig.swg<br />
-Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_readonly_variables
-
-Same as %immutable. Deprecated.
-
------
-
-'''%readwrite'''
-
-Defined: swig.swg<br />
-Documentation: http://www.swig.org/Doc3.0/SWIG.html#SWIG_readonly_variables
-
-Same as %clearimmutable. Deprecated.
-
------
-
 '''%refobject'''
 
 Defined: swig.swg<br />
