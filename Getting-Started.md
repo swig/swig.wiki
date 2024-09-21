@@ -6,7 +6,7 @@ This page contains advice on what to install in order to get the SWIG examples u
 Linux - Ubuntu
 --------------
 
-Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander, Trusty Tahr, Xenial Xerus, Bionic Beaver, Focal Fossa, Jammy Jellyfish and are also likely to be suitable for Debian.
+Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander, Trusty Tahr, Xenial Xerus, Bionic Beaver, Focal Fossa, Jammy Jellyfish, Noble Numbat and are also likely to be suitable for Debian.
 Run the following to get the essential tools to build the SWIG executable from the distribution tarball, eg swig-4.0.0.tar.gz:
 
     sudo apt-get install build-essential libpcre2-dev libpcre3-dev
@@ -27,10 +27,10 @@ Run the following which installs the languages that have supported status:
     sudo apt install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
     sudo apt install guile-2.2-dev (Ubuntu 18.04 - Bionic Beaver or later)
     sudo apt install nodejs node-gyp # Javascript Node (Ubuntu 14.04 - Trusty Tahr or later)
-    sudo apt install libwebkit2gtk-4.0-dev # Javascript JSC (Ubuntu 20.04 - Focal Fossa or later)
+    sudo apt install libwebkit2gtk-4.1-dev # Javascript JSC (Ubuntu 24.04 - Noble Nombat or later)
     sudo apt install lua5.3 liblua5.3-dev
     sudo apt install mono-devel # C#
-    sudo apt install octave liboctave-dev
+    sudo apt install octave-dev # (Ubuntu 22.04 - Jammy Jellyfish or later)
     sudo apt install default-jdk-headless # Java
     sudo apt install php-cli php-dev
     sudo apt install python-dev # Python 2 (no longer available from Ubuntu 22.04 - Jammy Jellyfish)
@@ -41,6 +41,11 @@ Run the following which installs the languages that have supported status:
     sudo apt install tcl-dev
 
 One line installs for all of the above...
+
+For Ubuntu Noble Numbat, use:
+
+    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev nodejs node-gyp libwebkit2gtk-4.1-dev lua5.3 liblua5.3-dev mono-devel octave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+
 
 For Ubuntu Jammy Jellyfish, use:
 
@@ -94,9 +99,11 @@ Older versions:
     sudo apt-get install mzscheme drscheme # Mzscheme (Ubuntu 10.04 - Lucid Lynx and earlier)
     sudo apt-get install guile-1.8-dev # (Ubuntu 14.04 - Trusty Tahr and earlier)
     sudo apt-get install libwebkitgtk-dev # Javascript JSC (Ubuntu 14.04 - Trusty Tahr or later)
+    sudo apt-get install libwebkit2gtk-4.0-dev # Javascript JSC (Ubuntu 22.04 - Ubuntu Jellyfish or earlier)
     sudo apt-get install libv8-dev # Javascript v8 (Ubuntu 14.04 - Trusty Tahr to Ubuntu 18.04 - Bionic Beaver). Superceded by libnode-dev.
     sudo apt-get install octave2.9 octave2.9-headers # (Ubuntu 11.04 - Natty Narwhal and earlier)
     sudo apt-get install octave3.2 octave3.2-headers # (Ubuntu 12.04 - Precise Pangolin and earlier)
+    sudo apt-get install octave liboctave-dev # (Ubuntu 22.04 - Jammy Jellyfish and earlier)
     sudo apt-get install php5-cli php5-dev (Ubuntu 14.04 - Trusty Tahr and earlier)
     sudo apt-get install ruby1.8 ruby1.8-dev (Ubuntu 12.04 - Precise Pangolin and earlier)
     sudo apt-get install tcl8.4-dev # (Ubuntu 12.04 - Precise Pangolin and earlier)
