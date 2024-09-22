@@ -128,7 +128,7 @@ To run the test-suite just for language xxx, replace xxx with one of csharp, jav
 
     make check-xxx-test-suite
 
-Further details on how to run the test-suite and write test cases: <http://www.swig.org/Doc4.0/Extending.html#Extending_test_suite>
+Further details on how to run the test-suite and write test cases: <http://www.swig.org/Doc4.2/Extending.html#Extending_test_suite>
 
 To run an example, cd into the directory, then run 'make check', for example:
 
@@ -158,11 +158,17 @@ First install the following
 
 For the official pdf documentation generation wkhtmltopdf patched with qt is required as per instructions in Doc/Manual/Makefile.
 
-Creating the tarball and the windows zip file is then a matter of running the following where &lt;version&gt; should be replaced by the version number, eg 3.0.2 and &lt;branch&gt; should be replaced by the branch name in Github that you want to build, eg master:
+Creating the release tarball is done by the `Tools/mkdist.py` script. Pass the `--help` option to get a full list of options available, but normally one would just run the following where `<version>` should be replaced by the version number, eg 3.0.2:
 
     cd Tools
-    python ./mkdist.py <version> <branch>
+    ./mkdist.py <version>
+
+Building the Windows binary and the Windows zip file requires the release tarball created above. The script used is `Tools/mkwindows.sh` and is used as follows:
+
+    cd Tools
     ./mkwindows.sh <version>
+
+Use the `--help` option to get a full list of options such as building a 32-bit Windows binary instead of the default 64-bit binary (from swig-4.3.0 and later).
 
 Linux - SUSE
 ------------
