@@ -168,7 +168,7 @@ Building the Windows binary and the Windows zip file requires the release tarbal
     cd Tools
     ./mkwindows.sh <version>
 
-Use the `--help` option to get a full list of options such as building a 32-bit Windows binary instead of the default 64-bit binary (from swig-4.3.0 and later).
+Use the `--help` option to get a full list of options such as building a 32-bit Windows binary instead of the default 64-bit binary (from swig-4.3.0 and later). For 32-bit wine support, you may also need to install and configure 32-bit wine (not covered here).
 
 Linux - SUSE
 ------------
