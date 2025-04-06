@@ -88,7 +88,7 @@ Bison may need to be built from source for swig-4.2 and later if using an old ve
 
 The following installs a few other useful packages and languages that have experimental status:
 
-    sudo apt install python3-pip && sudo pip3 install pycodestyle # For python style checking (Ubuntu 18.04 - Bionic Beaver and later)
+    sudo apt install pycodestyle # For python style checking (Ubuntu 20.04 - Focal Fossa and later)
     sudo apt install racket # Mzscheme/Racket # (Ubuntu 10.10 - Maverick Meerkat or later)
     sudo apt install ocaml camlp4
     sudo apt install ldc # For D language (Ubuntu 10.10 - Maverick Meerkat or later)
