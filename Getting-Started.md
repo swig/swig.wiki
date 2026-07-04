@@ -6,12 +6,12 @@ This page contains advice on what to install in order to get the SWIG examples u
 Linux - Ubuntu
 --------------
 
-Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander, Trusty Tahr, Xenial Xerus, Bionic Beaver, Focal Fossa, Jammy Jellyfish, Noble Numbat and are also likely to be suitable for Debian.
+Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander, Trusty Tahr, Xenial Xerus, Bionic Beaver, Focal Fossa, Jammy Jellyfish, Noble Numbat, Resolute Raccoon and are also likely to be suitable for Debian.
 Run the following to get the essential tools to build the SWIG executable from the distribution tarball, eg swig-4.0.0.tar.gz:
 
-    sudo apt-get install build-essential libpcre2-dev libpcre3-dev
+    sudo apt-get install build-essential libpcre2-dev
 
-Note that libpcre2-dev is needed for swig-4.1.0 and later and libpcre3-dev is for prior versions.
+Note that libpcre2-dev is needed for swig-4.1.0 and later. Change to use libpcre3-dev for prior versions.
 
 If you want to build the SWIG executable from Git (ie you are not using the distribution tarball) run the following in addition to the above:
 
@@ -25,7 +25,7 @@ Run the following which installs the languages that have supported status:
 
     #Note: Perl is installed by default
     sudo apt install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
-    sudo apt install guile-2.2-dev (Ubuntu 18.04 - Bionic Beaver or later)
+    sudo apt install guile-3.0-dev # (Ubuntu 22.04 - Resolute Raccoon or later)
     sudo apt install nodejs node-gyp # Javascript Node (Ubuntu 14.04 - Trusty Tahr or later)
     sudo apt install libwebkit2gtk-4.1-dev # Javascript JSC (Ubuntu 24.04 - Noble Nombat or later)
     sudo apt install lua5.3 liblua5.3-dev
@@ -41,6 +41,10 @@ Run the following which installs the languages that have supported status:
     sudo apt install tcl-dev
 
 One line installs for all of the above...
+
+For Ubuntu Resolute Raccoon, use:
+
+    sudo apt install build-essential libpcre2-dev autoconf automake libtool bison git libboost-dev golang-go guile-3.0-dev nodejs node-gyp libwebkit2gtk-4.1-dev lua5.3 liblua5.3-dev mono-devel octave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 For Ubuntu Noble Numbat, use:
 
@@ -95,9 +99,10 @@ The following installs a few other useful packages and languages that have exper
 
 Older versions:
 
+    sudo apt-get install guile-1.8-dev # (Ubuntu 14.04 - Trusty Tahr and earlier)
+    sudo apt-get install guile-2.2-dev (Ubuntu 26.04 - Resolute Raccoon or earlier)
     sudo apt-get install lua5.1 liblua5.1-0-dev (Ubuntu 13.04 - Raring Ringtail and earlier)
     sudo apt-get install mzscheme drscheme # Mzscheme (Ubuntu 10.04 - Lucid Lynx and earlier)
-    sudo apt-get install guile-1.8-dev # (Ubuntu 14.04 - Trusty Tahr and earlier)
     sudo apt-get install libwebkitgtk-dev # Javascript JSC (Ubuntu 14.04 - Trusty Tahr or later)
     sudo apt-get install libwebkit2gtk-4.0-dev # Javascript JSC (Ubuntu 22.04 - Jammy Jellyfish or earlier)
     sudo apt-get install libv8-dev # Javascript v8 (Ubuntu 14.04 - Trusty Tahr to Ubuntu 18.04 - Bionic Beaver). Superceded by libnode-dev.
