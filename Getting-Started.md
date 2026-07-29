@@ -92,7 +92,6 @@ Bison may need to be built from source for swig-4.2 and later if using an old ve
 
 The following installs a few other useful packages and languages that have experimental status:
 
-    sudo apt install pycodestyle # For python style checking (Ubuntu 20.04 - Focal Fossa and later)
     sudo apt install racket # Mzscheme/Racket # (Ubuntu 10.10 - Maverick Meerkat or later)
     sudo apt install ocaml camlp4
     sudo apt install ldc # For D language (Ubuntu 10.10 - Maverick Meerkat or later)
@@ -148,11 +147,13 @@ To run an example, cd into the directory, then run 'make check', for example:
 
 Some other useful bits to install if you are developing SWIG...
 
-    sudo apt-get install vim-gtk3 # Vim editor
-    sudo apt-get install emacs # Emacs editor
     sudo apt-get install r-base-html r-doc-pdf r-doc-html # For the R language
     sudo apt-get install valgrind # Fantastic error checking tool
     sudo apt-get install meld # Visual diff and merge tool
+    sudo apt-get install clang-format # Required when modifying source code (Ubuntu 24.04 - Noble Numbat or later)
+    sudo apt-get install pycodestyle # For python style checking (Ubuntu 20.04 - Focal Fossa and later)
+    sudo apt-get install vim-gtk3 # Vim editor
+    sudo apt-get install emacs # Emacs editor
 
 ### Building a full release
 
