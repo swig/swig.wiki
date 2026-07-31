@@ -25,10 +25,11 @@ Run the following which installs the languages that have supported status:
 
     #Note: Perl is installed by default
     sudo apt install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
-    sudo apt install guile-3.0-dev # (Ubuntu 22.04 - Resolute Raccoon or later)
+    sudo apt install guile-3.0-dev # (Ubuntu 22.04 - Jammy Jellyfish or later)
+    sudo apt install libnode-dev # JavaScript v8 (Ubuntu 22.04 - Jammy Jellyfish or later)
     sudo apt install nodejs node-gyp # JavaScript Node (Ubuntu 14.04 - Trusty Tahr or later)
-    sudo apt install node-addon-api node-gyp # JavaScript Node-API (Ubuntu 24.04 - Noble Nombat or later)
-    sudo apt install libwebkit2gtk-4.1-dev # JavaScript JSC (Ubuntu 24.04 - Noble Nombat or later)
+    sudo apt install node-addon-api node-gyp # JavaScript Node-API (Ubuntu 24.04 - Noble Numbat or later)
+    sudo apt install libwebkit2gtk-4.1-dev # JavaScript JSC (Ubuntu 24.04 - Noble Numbat or later)
     sudo apt install lua5.3 liblua5.3-dev
     sudo apt install mono-devel # C#
     sudo apt install octave-dev # (Ubuntu 22.04 - Jammy Jellyfish or later)
@@ -45,20 +46,20 @@ One line installs for all of the above...
 
 For Ubuntu Resolute Raccoon, use:
 
-    sudo apt install build-essential libpcre2-dev autoconf automake libtool bison git libboost-dev golang-go guile-3.0-dev nodejs node-gyp node-addon-api libwebkit2gtk-4.1-dev lua5.3 liblua5.3-dev mono-devel octave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+    sudo apt install build-essential libpcre2-dev autoconf automake libtool bison git libboost-dev golang-go guile-3.0-dev libnode-dev nodejs node-gyp node-addon-api libwebkit2gtk-4.1-dev lua5.3 liblua5.3-dev mono-devel octave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 For Ubuntu Noble Numbat, use:
 
-    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev nodejs node-gyp node-addon-api libwebkit2gtk-4.1-dev lua5.3 liblua5.3-dev mono-devel octave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev libnode-dev nodejs node-gyp node-addon-api libwebkit2gtk-4.1-dev lua5.3 liblua5.3-dev mono-devel octave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 
 For Ubuntu Jammy Jellyfish, use:
 
-    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev nodejs node-gyp libwebkit2gtk-4.0-dev lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev libnode-dev nodejs node-gyp libwebkit2gtk-4.0-dev lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 For Ubuntu Focal Fossa, use:
 
-    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev nodejs node-gyp libwebkit2gtk-4.0-dev lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
+    sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev libnode-dev nodejs node-gyp libwebkit2gtk-4.0-dev lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 For Ubuntu Bionic Beaver, use:
 
@@ -105,7 +106,7 @@ Older versions:
     sudo apt-get install mzscheme drscheme # Mzscheme (Ubuntu 10.04 - Lucid Lynx and earlier)
     sudo apt-get install libwebkitgtk-dev # JavaScript JSC (Ubuntu 14.04 - Trusty Tahr or later)
     sudo apt-get install libwebkit2gtk-4.0-dev # JavaScript JSC (Ubuntu 22.04 - Jammy Jellyfish or earlier)
-    sudo apt-get install libv8-dev # JavaScript v8 (Ubuntu 14.04 - Trusty Tahr to Ubuntu 18.04 - Bionic Beaver). Superceded by libnode-dev.
+    sudo apt-get install libv8-dev # JavaScript v8 (Ubuntu 14.04 - Trusty Tahr to Ubuntu 18.04 - Bionic Beaver). Superseded by libnode-dev.
     sudo apt-get install octave2.9 octave2.9-headers # (Ubuntu 11.04 - Natty Narwhal and earlier)
     sudo apt-get install octave3.2 octave3.2-headers # (Ubuntu 12.04 - Precise Pangolin and earlier)
     sudo apt-get install octave liboctave-dev # (Ubuntu 22.04 - Jammy Jellyfish and earlier)
