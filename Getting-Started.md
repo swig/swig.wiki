@@ -26,7 +26,7 @@ Run the following which installs the languages that have supported status:
     #Note: Perl is installed by default
     sudo apt install golang-go # For Go language (Ubuntu 12.04 - Precise Pangolin or later)
     sudo apt install guile-3.0-dev # (Ubuntu 22.04 - Jammy Jellyfish or later)
-    sudo apt install libnode-dev # JavaScript v8 (Ubuntu 22.04 - Jammy Jellyfish or later)
+    sudo apt install libnode-dev # JavaScript v8 (Ubuntu 20.04 - Focal Fossa or later)
     sudo apt install nodejs node-gyp # JavaScript Node (Ubuntu 14.04 - Trusty Tahr or later)
     sudo apt install node-addon-api node-gyp # JavaScript Node-API (Ubuntu 24.04 - Noble Numbat or later)
     sudo apt install libwebkit2gtk-4.1-dev # JavaScript JSC (Ubuntu 24.04 - Noble Numbat or later)
@@ -44,38 +44,34 @@ Run the following which installs the languages that have supported status:
 
 One line installs for all of the above...
 
-For Ubuntu Resolute Raccoon, use:
+For Ubuntu 26.04 - Resolute Raccoon, use:
 
     sudo apt install build-essential libpcre2-dev autoconf automake libtool bison git libboost-dev golang-go guile-3.0-dev libnode-dev nodejs node-gyp node-addon-api libwebkit2gtk-4.1-dev lua5.3 liblua5.3-dev mono-devel octave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
-For Ubuntu Noble Numbat, use:
+For Ubuntu 24.04 - Noble Numbat, use:
 
     sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev libnode-dev nodejs node-gyp node-addon-api libwebkit2gtk-4.1-dev lua5.3 liblua5.3-dev mono-devel octave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
 
-For Ubuntu Jammy Jellyfish, use:
+For Ubuntu 22.04 - Jammy Jellyfish, use:
 
     sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev libnode-dev nodejs node-gyp libwebkit2gtk-4.0-dev lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
-For Ubuntu Focal Fossa, use:
+For Ubuntu 20.04 - Focal Fossa, use:
 
     sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev libnode-dev nodejs node-gyp libwebkit2gtk-4.0-dev lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
-For Ubuntu Bionic Beaver, use:
+For Ubuntu 18.04 - Bionic Beaver, use:
 
     sudo apt install build-essential libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.2-dev            lua5.3 liblua5.3-dev mono-devel octave liboctave-dev default-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
-For Ubuntu Xenial Xerus, use:
+For Ubuntu 16.04 - Xenial Xerus, use:
 
     sudo apt install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev golang-go guile-2.0-dev nodejs npm lua5.3 liblua5.3-dev mono-devel octave liboctave-dev openjdk-9-jdk-headless php-cli php-dev python-dev python3-dev r-base ruby ruby-dev tcl-dev scilab libxml2-dev
 
-For Ubuntu Trusty Tahr, use:
+For Ubuntu 14.04 - Trusty Tahr, use:
 
     sudo apt-get install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev python-dev ruby ruby-dev tcl-dev mono-devel lua5.2 liblua5.2-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev 
-
-For Ubuntu Raring Ringtail and Saucy Salamander, use:
-
-    sudo apt-get install build-essential libpcre2-dev libpcre3-dev autoconf automake libtool bison git libboost-dev python-dev ruby ruby-dev tcl-dev mono-devel lua5.1 liblua5.1-0-dev octave liboctave-dev php5-cli php5-dev openjdk-7-jdk guile-2.0-dev
 
 For older versions of Ubuntu:
 
