@@ -9,17 +9,17 @@ Linux - Ubuntu
 Installing applications is very easy on Ubuntu (one of the most popular Linux operating systems) and the following should have you up and running very quickly. The instructions have worked on Hardy Heron, Intrepid Ibex, Lucid Lynx, Maverick Meerkat, Precise Pangolin, Quantal Quetzal, Raring Ringtail, Saucy Salamander, Trusty Tahr, Xenial Xerus, Bionic Beaver, Focal Fossa, Jammy Jellyfish, Noble Numbat, Resolute Raccoon and are also likely to be suitable for Debian.
 Run the following to get the essential tools to build the SWIG executable from the distribution tarball, eg swig-4.0.0.tar.gz:
 
-    sudo apt-get install build-essential libpcre2-dev
+    sudo apt install build-essential libpcre2-dev
 
 Note that libpcre2-dev is needed for swig-4.1.0 and later. Change to use libpcre3-dev for prior versions.
 
 If you want to build the SWIG executable from Git (ie you are not using the distribution tarball) run the following in addition to the above:
 
-    sudo apt-get install autoconf automake libtool bison git
+    sudo apt install autoconf automake libtool bison git
 
 Add some additional dependencies for the test-suite:
 
-    sudo apt-get install libboost-dev
+    sudo apt install libboost-dev
 
 Run the following which installs the languages that have supported status:
 
@@ -80,8 +80,8 @@ For older versions of Ubuntu:
 <a name="bison"></a>
 Bison may need to be built from source for swig-4.2 and later if using an old version of Ubuntu. bison-3.5 or later is required in turn is needed as the distro supplied versions of bison for Ubuntu 18.04 - Bionic Beaver and earlier have versions which are too old. The commands below build and install bison-3.5.1 from the Ubuntu Focal 20.04 source package repo: https://packages.ubuntu.com/source/focal/bison and worked on Ubuntu Bionic 18.04. Versions of bison even newer than bison-3.5 require autotool upgrades, which is even more challenging.
 
-    sudo apt-get -y remove bison # remove old version if present
-    sudo apt-get -y install dpkg-dev help2man
+    sudo apt -y remove bison # remove old version if present
+    sudo apt -y install dpkg-dev help2man
     wget http://archive.ubuntu.com/ubuntu/pool/main/b/bison/bison_3.5.1+dfsg-1.dsc http://archive.ubuntu.com/ubuntu/pool/main/b/bison/bison_3.5.1+dfsg.orig.tar.xz http://archive.ubuntu.com/ubuntu/pool/main/b/bison/bison_3.5.1+dfsg-1.debian.tar.xz
     dpkg-source -x bison_3.5.1+dfsg-1.dsc
     cd bison-3.5.1+dfsg/
@@ -97,8 +97,8 @@ The following installs a few other useful packages and languages that have exper
 Older versions:
 
     sudo apt-get install guile-1.8-dev # (Ubuntu 14.04 - Trusty Tahr and earlier)
-    sudo apt-get install guile-2.2-dev (Ubuntu 26.04 - Resolute Raccoon or earlier)
-    sudo apt-get install lua5.1 liblua5.1-0-dev (Ubuntu 13.04 - Raring Ringtail and earlier)
+    sudo apt-get install guile-2.2-dev # (Ubuntu 26.04 - Resolute Raccoon or earlier)
+    sudo apt-get install lua5.1 liblua5.1-0-dev # (Ubuntu 13.04 - Raring Ringtail and earlier)
     sudo apt-get install mzscheme drscheme # Mzscheme (Ubuntu 10.04 - Lucid Lynx and earlier)
     sudo apt-get install libwebkitgtk-dev # JavaScript JSC (Ubuntu 14.04 - Trusty Tahr or later)
     sudo apt-get install libwebkit2gtk-4.0-dev # JavaScript JSC (Ubuntu 22.04 - Jammy Jellyfish or earlier)
@@ -145,20 +145,26 @@ To run an example, cd into the directory, then run 'make check', for example:
 
 Some other useful bits to install if you are developing SWIG...
 
-    sudo apt-get install r-base-html r-doc-pdf r-doc-html # For the R language
-    sudo apt-get install valgrind # Fantastic error checking tool
-    sudo apt-get install meld # Visual diff and merge tool
-    sudo apt-get install clang-format # Required when modifying source code (Ubuntu 24.04 - Noble Numbat or later)
-    sudo apt-get install pycodestyle # For python style checking (Ubuntu 20.04 - Focal Fossa and later)
-    sudo apt-get install vim-gtk3 # Vim editor
-    sudo apt-get install emacs # Emacs editor
+    sudo apt install r-base-html r-doc-pdf r-doc-html # For the R language
+    sudo apt install valgrind # Fantastic error checking tool
+    sudo apt install meld # Visual diff and merge tool
+    sudo apt install clang-format # Required when modifying source code (Ubuntu 24.04 - Noble Numbat or later)
+    sudo apt install pycodestyle # For python style checking (Ubuntu 20.04 - Focal Fossa and later)
+    sudo apt install vim-gtk3 # Vim editor
+    sudo apt install emacs # Emacs editor
+    sudo apt install python3-pip # For installing pip packages
+
+Useful python pip installs...
+    sudo apt install pipx
+    pipx ensurepath
+    pipx install pyrefly # Python PEP 484 typehints checker
 
 ### Building a full release
 
 The full distribution can be built quite easily. This includes building the Windows version on Linux.
 First install the following
 
-    sudo apt-get install htmldoc mingw-w64 wine wput tidy yodl
+    sudo apt install htmldoc mingw-w64 wine wput tidy yodl
 
 For the official pdf documentation generation wkhtmltopdf patched with qt is required as per instructions in Doc/Manual/Makefile.
 
