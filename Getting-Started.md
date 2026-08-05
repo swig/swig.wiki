@@ -152,9 +152,9 @@ Some other useful bits to install if you are developing SWIG...
     sudo apt install pycodestyle # For python style checking (Ubuntu 20.04 - Focal Fossa and later)
     sudo apt install vim-gtk3 # Vim editor
     sudo apt install emacs # Emacs editor
-    sudo apt install python3-pip # For installing pip packages
 
 Useful python pip installs...
+
     sudo apt install pipx
     pipx ensurepath
     pipx install pyrefly # Python PEP 484 typehints checker
