@@ -3,6 +3,8 @@ Getting Started
 
 This page contains advice on what to install in order to get the SWIG examples up and running quickly. It also contains information for building the SWIG executable and distribution tarball and Windows distribution zip file.
 
+To contribute a change to SWIG, see [CONTRIBUTING.md](https://github.com/swig/swig/blob/master/CONTRIBUTING.md) for how to test it and open a pull request.
+
 Linux - Ubuntu
 --------------
 
@@ -130,7 +132,7 @@ To run the test-suite just for language xxx, replace xxx with one of csharp, jav
 
     make check-xxx-test-suite
 
-Further details on how to run the test-suite and write test cases: <http://www.swig.org/Doc4.2/Extending.html#Extending_test_suite>
+Further details on how to run the test-suite and write test cases: <https://www.swig.org/Doc4.5/Extending.html#Extending_test_suite>
 
 To run an example, cd into the directory, then run 'make check', for example:
 
@@ -215,4 +217,6 @@ SWIG can now be built and used. Follow the instructions at <http://www.swig.org/
 Windows
 -------
 
-Please see the instructions at <http://www.swig.org/Doc4.2/Windows.html>. Also see [Building a full release](#building-a-full-release) above for the `mkwindows.sh` script that is used to build the official Windows release.
+Please see the instructions at <https://www.swig.org/Doc4.5/Windows.html>. Also see
+[Building a full release](#building-a-full-release) above for the `mkwindows.sh` script that
+is used to build the official Windows release.
