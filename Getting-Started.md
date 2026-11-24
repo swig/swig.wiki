@@ -160,6 +160,7 @@ Useful python pip installs...
     sudo apt install pipx
     pipx ensurepath
     pipx install pyrefly # Python PEP 484 typehints checker
+    pipx install abi3audit # Python abi3 violations and inconsistencies scanner
 
 ### Building a full release
 
